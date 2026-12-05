@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:14:01+01:00",
+ "generated_at": "2026-12-05T12:54:39+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-04T05:13:57+01:00",
-   "count": 364
+   "fetched_at": "2026-12-05T12:54:35+01:00",
+   "count": 362
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -18,8 +18,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-04T05:13:59+01:00",
-   "count": 269
+   "fetched_at": "2026-12-05T12:54:37+01:00",
+   "count": 264
   },
   "fotbal": {
    "short_name": "chanceliga.cz",
@@ -28,8 +28,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-04T05:14:01+01:00",
-   "count": 24
+   "fetched_at": "2026-12-05T12:54:39+01:00",
+   "count": 23
   },
   "poradatele": {
    "short_name": "web pořadatele",
@@ -38,8 +38,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-04T05:14:01+01:00",
-   "count": 6
+   "fetched_at": "2026-12-05T12:54:39+01:00",
+   "count": 5
   }
  },
  "events": [
@@ -618,20 +618,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-327454",
-   "name": "Roman Franta – Knihovny a knihomolové",
-   "date_from": "2026-11-04",
-   "date_to": "2026-12-04",
-   "time": null,
-   "place": "Veselá 238/39, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Výstavy a galerie",
-   "source_categories": "Komentované prohlídky, Výstava",
-   "url": "https://www.gotobrno.cz/akce/roman-franta-knihovny-a-knihomolove/",
-   "source": "brno"
-  },
-  {
    "id": "brno-326216",
    "name": "7týdenní kurz současného tance",
    "date_from": "2026-11-05",
@@ -817,7 +803,7 @@
    "id": "brno-293643",
    "name": "BRNO ART OPEN ADVENT",
    "date_from": "2026-11-27",
-   "date_to": "2026-12-06",
+   "date_to": "2027-01-06",
    "time": null,
    "place": "",
    "city": "Brno",
@@ -912,34 +898,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-331195",
-   "name": "Andělé z lesa",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": null,
-   "place": "Babice nad Svitavou 141, 664 01 Babice nad Svitavou, Czechia",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/andele-z-lesa-3/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2928423",
-   "name": "BYD Energie Karlovy Vary – HC VERVA Litvínov (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "18:00",
-   "place": "",
-   "city": "Karlovy Vary",
-   "region": "karlovarsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928423",
-   "source": "hokej"
-  },
-  {
    "id": "brno-324105",
    "name": "Beats for Love Winter",
    "date_from": "2026-12-04",
@@ -954,20 +912,6 @@
    "source": "brno"
   },
   {
-   "id": "hokej-2928428",
-   "name": "Bílí Tygři Liberec – HC Kometa Brno (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "18:00",
-   "place": "",
-   "city": "Liberec",
-   "region": "liberecky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928428",
-   "source": "hokej"
-  },
-  {
    "id": "brno-331634",
    "name": "Deskopsina Vinohrady",
    "date_from": "2026-12-04",
@@ -980,134 +924,6 @@
    "source_categories": "Pro rodiny",
    "url": "https://www.gotobrno.cz/akce/deskopsina-vinohrady/",
    "source": "brno"
-  },
-  {
-   "id": "brno-328916",
-   "name": "Divadelní skupina DoppelL: Kavárna",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": null,
-   "place": "Jánská 12, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/divadelni-skupina-doppell-kavarna-2/",
-   "source": "brno"
-  },
-  {
-   "id": "fotbal-8458-fkp-sks",
-   "name": "FK Pardubice – SK Slavia Praha (fotbal, Chance Liga)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "17:00",
-   "place": "",
-   "city": "Pardubice",
-   "region": "pardubicky",
-   "category": "Sport",
-   "source_categories": "Sport, Fotbal, Chance Liga",
-   "url": "https://www.chanceliga.cz/zapas/8458-fkp-sks",
-   "source": "fotbal"
-  },
-  {
-   "id": "hokej-2928424",
-   "name": "HC Dynamo Pardubice – HC Olomouc (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "18:30",
-   "place": "",
-   "city": "Pardubice",
-   "region": "pardubicky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928424",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928429",
-   "name": "HC VÍTKOVICE RIDERA – HC Škoda Plzeň (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "17:30",
-   "place": "",
-   "city": "Ostrava",
-   "region": "moravskoslezsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928429",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-315521",
-   "name": "Kurz vědomostí tadatmya vedanta",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": null,
-   "place": "Josefská 15, Brno-střed",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/kurz-vedomosti-tadatmya-vedanta-3/",
-   "source": "brno"
-  },
-  {
-   "id": "por-jihocesky-marilyn-premiera-baletu-2026-12-04",
-   "name": "Marilyn (premiéra baletu)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "19:30",
-   "place": "Jihočeské divadlo",
-   "city": "České Budějovice",
-   "region": "jihocesky",
-   "category": "Divadlo",
-   "source_categories": "Oficiální program pořadatele",
-   "url": "https://www.jihoceskedivadlo.cz/program",
-   "organizer": "Jihočeské divadlo",
-   "organizer_url": "https://www.jihoceskedivadlo.cz/",
-   "source": "poradatele"
-  },
-  {
-   "id": "hokej-2928425",
-   "name": "Mountfield HK – BK Mladá Boleslav (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "18:00",
-   "place": "",
-   "city": "Hradec Králové",
-   "region": "kralovehradecky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928425",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-301670",
-   "name": "Patriarcha",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": null,
-   "place": "Malinovského náměstí 1, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/patriarcha/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2928426",
-   "name": "Rytíři Kladno – Banes Motor Č. Budějovice (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-04",
-   "date_to": "2026-12-04",
-   "time": "18:00",
-   "place": "",
-   "city": "Kladno",
-   "region": "stredocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928426",
-   "source": "hokej"
   },
   {
    "id": "brno-297604",
@@ -2106,6 +1922,20 @@
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928574",
    "source": "hokej"
+  },
+  {
+   "id": "brno-332034",
+   "name": "Dechy, smyčce, harfa a klavír.",
+   "date_from": "2026-12-08",
+   "date_to": "2026-12-08",
+   "time": null,
+   "place": "Komenského náměstí 6, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Hudba, Noční život, Vánoce",
+   "url": "https://www.gotobrno.cz/akce/dechy-smycce-harfa-a-klavir/",
+   "source": "brno"
   },
   {
    "id": "brno-305983",
@@ -3204,6 +3034,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-332040",
+   "name": "Šťastné a swingové!",
+   "date_from": "2026-12-13",
+   "date_to": "2026-12-13",
+   "time": null,
+   "place": "Komenského náměstí 6, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Hudba, Noční život, Vánoce",
+   "url": "https://www.gotobrno.cz/akce/stastne-a-swingove/",
+   "source": "brno"
+  },
+  {
    "id": "brno-188079",
    "name": "(R)Evoluce – kabaret o budoucnosti",
    "date_from": "2026-12-14",
@@ -3890,6 +3734,20 @@
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928443",
    "source": "hokej"
+  },
+  {
+   "id": "brno-332019",
+   "name": "Odpoledne portugalských vánočních chutí s Josém: pastely&dezerty",
+   "date_from": "2026-12-18",
+   "date_to": "2026-12-18",
+   "time": null,
+   "place": "Kounicova 23, 60200, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Ostatní",
+   "source_categories": "Gastronomické",
+   "url": "https://www.gotobrno.cz/akce/odpoledne-portugalskych-vanocnich-chuti-s-josem-pastelydezerty/",
+   "source": "brno"
   },
   {
    "id": "brno-331951",
@@ -4708,7 +4566,7 @@
    "name": "AZ Havířov – RI OKNA Berani Zlín (hokej, Maxa liga)",
    "date_from": "2026-12-27",
    "date_to": "2026-12-27",
-   "time": "17:00",
+   "time": "15:00",
    "place": "",
    "city": "Havířov",
    "region": "moravskoslezsky",
@@ -5562,7 +5420,7 @@
    "name": "HC Slavia Praha – HC Tábor (hokej, Maxa liga)",
    "date_from": "2027-01-06",
    "date_to": "2027-01-06",
-   "time": "18:00",
+   "time": "11:30",
    "place": "",
    "city": "Praha",
    "region": "praha",
@@ -7907,6 +7765,20 @@
    "category": "Sport",
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928543",
+   "source": "hokej"
+  },
+  {
+   "id": "hokej-2931103",
+   "name": "HC Dukla Jihlava – HC Stadion Litoměřice (hokej, Maxa liga)",
+   "date_from": "2027-01-31",
+   "date_to": "2027-01-31",
+   "time": "17:30",
+   "place": "",
+   "city": "Jihlava",
+   "region": "vysocina",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Maxa liga",
+   "url": "https://www.hokej.cz/zapas/2931103",
    "source": "hokej"
   },
   {
