@@ -645,7 +645,7 @@ p {
 
 .viewer-tabs-wrap {
   margin-bottom: 1.25rem;
-  overflow-x: auto;
+  overflow-x: visible;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
@@ -656,12 +656,13 @@ p {
 
 .viewer-tabs {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
   padding: 0.38rem;
   background: var(--bg-alt);
   border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  min-width: max-content;
+  border-radius: 1.4rem;
+  max-width: 100%;
 }
 
 .viewer-tab {
