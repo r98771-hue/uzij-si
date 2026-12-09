@@ -180,8 +180,8 @@ window.SITE_DATA = {
         cameraPosition: "Skutečná fotografie, podzim 2026 · panoramatický pohled ze země přes pozemek",
         description:
           "Panoramatický pohled ze země přes vyklizenou část p.č. 11/4 po podzimním úklidu. Vlevo je hospodářská budova, vpravo oplocení a stromy. Uprostřed stojí bagr, který pozemek uklízel.",
-        cleanImage: "assets/foto-panorama-zem.jpg",
-        markedImage: "assets/foto-panorama-zem.jpg",
+        cleanImage: "assets/foto-panorama-zem-v2.jpg",
+        markedImage: "assets/foto-panorama-zem-v2.jpg",
         supportsPlanOverlay: false,
         singleImage: true,
         realPhoto: true,
