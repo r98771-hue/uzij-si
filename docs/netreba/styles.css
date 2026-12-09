@@ -828,6 +828,17 @@ p {
   background: #ffffff;
 }
 
+/* Wide ground panorama: stage follows the photo proportions so there is no empty letterbox */
+.compare-stage[data-wide="true"] {
+  aspect-ratio: 1493 / 335;
+  background: #1c221f;
+}
+
+.compare-stage-lightbox[data-wide="true"] {
+  aspect-ratio: 1493 / 335;
+  width: min(100%, calc(70vh * 1493 / 335));
+}
+
 .compare-stage[data-view-id="plan"] .stage-img,
 .compare-stage[data-contain="true"] .stage-img {
   object-fit: contain;

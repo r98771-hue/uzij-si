@@ -536,6 +536,7 @@
   }
 
   function getHotspotConfig(view, activeMode) {
+    if (view.realPhoto) return null;
     if (view.id === "plan") {
       return activeMode === "clean" ? VIEW_HOTSPOTS["katastr-11-4"] : null;
     }
@@ -709,7 +710,7 @@
     const isDrone = Boolean(view.supportsPlanOverlay && view.planOverlayImage);
     const isSingle = Boolean(view.singleImage);
     const isLayers = Boolean(view.layers);
-    const isMapContain = Boolean(view.isMapView || view.id === "plan");
+    const isMapContain = Boolean(view.isMapView || view.id === "plan" || view.widePhoto);
     const activeMode = isLayers ? "layers" : isSingle ? "single" : state.viewMode;
 
     // Zobrazení / skrytí horní přepínací lišty (u všech pohledů kromě jednosnímkových map a katastru)
@@ -768,6 +769,7 @@
       p.stage.setAttribute("data-mode", activeMode);
       p.stage.setAttribute("data-view-id", view.id);
       p.stage.setAttribute("data-contain", isMapContain ? "true" : "false");
+      p.stage.setAttribute("data-wide", view.widePhoto ? "true" : "false");
 
       p.clean.src = view.cleanImage;
       p.clean.alt = `${view.title} — ${beforeText}`;
@@ -806,6 +808,10 @@
       "viewer-slider-hint",
       activeMode === "layers"
         ? view.layers.hint
+        : view.realPhoto
+        ? "Skutečná fotografie pozemku – otevřete celou obrazovku pro větší detail"
+        : view.id === "prehled-katastr"
+        ? "Výřez z katastrální mapy a leteckého snímku ČÚZK – otevřete celou obrazovku pro větší detail"
         : activeMode === "single"
         ? "Najetím na parcelu zobrazíte její údaje, kliknutím ji otevřete v Nahlížení do katastru"
         : DATA.viewer.sliderHint
