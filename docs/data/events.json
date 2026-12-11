@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:06:15+01:00",
+ "generated_at": "2026-12-11T20:29:59+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-10T19:06:09+01:00",
-   "count": 355
+   "fetched_at": "2026-12-11T20:29:55+01:00",
+   "count": 345
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -18,8 +18,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-10T19:06:14+01:00",
-   "count": 270
+   "fetched_at": "2026-12-11T20:29:57+01:00",
+   "count": 269
   },
   "fotbal": {
    "short_name": "chanceliga.cz",
@@ -28,7 +28,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-10T19:06:15+01:00",
+   "fetched_at": "2026-12-11T20:29:59+01:00",
    "count": 24
   },
   "poradatele": {
@@ -38,7 +38,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-10T19:06:15+01:00",
+   "fetched_at": "2026-12-11T20:29:59+01:00",
    "count": 2
   }
  },
@@ -940,146 +940,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-331024",
-   "name": "BRNO BOOK OPEN",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Malinovského nám. 2",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Festivaly, Literatura, Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/brno-book-open/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330832",
-   "name": "Jiří Plocek: František Hamada – Primáš a člověk",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Kobližná 4, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba, Literatura",
-   "url": "https://www.gotobrno.cz/akce/jiri-plocek-frantisek-hamada-primas-a-clovek/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330818",
-   "name": "Plaveme na Vánoce Aquapark Kohoutovice",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Chalabalova 946/2a, 623 00 Brno - Kohoutovice",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/plaveme-na-vanoce-aquapark-kohoutovice/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-327927",
-   "name": "TOMÁŠ KOČKO & ORCHESTR",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Odbojářská 1127/2, 635 00 Brno-Bystrc, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/tomas-kocko-orchestr-3/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-320202",
-   "name": "Vánoční Gala Balet",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "2A, Sportovní 559, 602 00 Brno-Královo Pole-Ponava, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanocni-gala-balet/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-327423",
-   "name": "WHO CARES, WHO CARES?",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Bratislavská 249/68, Brno-sever-Zábrdovice, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/who-cares-who-cares-6/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-328709",
-   "name": "Workshop: Jak si vytvářet bezpečné a férové pracovní prostředí? / 4. ročník konference WOMEN IN ART",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Kounicova 686/22, Brno-střed-Veveří, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/workshop-jak-si-vytvaret-bezpecne-a-ferove-pracovni-prostredi-4-rocnik-konference-women-in-art/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-316718",
-   "name": "ZIMNÍ SNĚNÍ",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Rooseveltova 31/7, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/zimni-sneni/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-316780",
-   "name": "přistiŽENA – Ivy Kolcun",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Lazaretní 9, Areál Nové Zbrojovky, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/pristizena-ivy-kolcun/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-329171",
-   "name": "Čarodky aneb Žena bez espritu a muž s fluidem hledají společnou chemii",
-   "date_from": "2026-12-10",
-   "date_to": "2026-12-10",
-   "time": null,
-   "place": "Leitnerova 2, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/carodky-aneb-zena-bez-espritu-a-muz-s-fluidem-hledaji-spolecnou-chemii-13/",
-   "source": "brno"
-  },
-  {
    "id": "brno-323646",
    "name": "7 DIVŮ STAROVĚKU",
    "date_from": "2026-12-11",
@@ -1162,20 +1022,6 @@
    "source_categories": "Gastronomické, Hudba, Noční život, Tanec",
    "url": "https://www.gotobrno.cz/akce/ples-vut-2/",
    "source": "brno"
-  },
-  {
-   "id": "hokej-2930974",
-   "name": "SC Retia Kolín – HC Baník Sokolov (hokej, Maxa liga)",
-   "date_from": "2026-12-11",
-   "date_to": "2026-12-11",
-   "time": "18:00",
-   "place": "",
-   "city": "Kolín",
-   "region": "stredocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930974",
-   "source": "hokej"
   },
   {
    "id": "brno-325160",
