@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:08:05+01:00",
+ "generated_at": "2026-12-13T18:36:13+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-12T19:08:01+01:00",
-   "count": 334
+   "fetched_at": "2026-12-13T18:36:09+01:00",
+   "count": 321
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -18,8 +18,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-12T19:08:04+01:00",
-   "count": 267
+   "fetched_at": "2026-12-13T18:36:11+01:00",
+   "count": 261
   },
   "fotbal": {
    "short_name": "chanceliga.cz",
@@ -28,8 +28,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-12T19:08:05+01:00",
-   "count": 23
+   "fetched_at": "2026-12-13T18:36:13+01:00",
+   "count": 19
   },
   "poradatele": {
    "short_name": "web pořadatele",
@@ -38,8 +38,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-12T19:08:05+01:00",
-   "count": 2
+   "fetched_at": "2026-12-13T18:36:13+01:00",
+   "count": 1
   }
  },
  "events": [
@@ -940,104 +940,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-332117",
-   "name": "Advent u šlechtičen",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Kobližná 1, Brno-střed",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Výstavy a galerie",
-   "source_categories": "Folklor, Hudba, Komentované prohlídky, Pro rodiny, Vánoce, Výstava",
-   "url": "https://www.gotobrno.cz/akce/advent-u-slechticen-3/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331765",
-   "name": "Adventní koncert Vachova sboru moravských učitelek",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Nezvalova 13, Brno-Lesná",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/adventni-koncert-vachova-sboru-moravskych-ucitelek/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-328936",
-   "name": "Divadlo Kam jdeš?: Je čas vyrazit",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Jánská 12, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/divadlo-kam-jdes-je-cas-vyrazit-4/",
-   "source": "brno"
-  },
-  {
-   "id": "fotbal-8470-hkr-zbr",
-   "name": "FC Hradec Králové – FC Zbrojovka Brno (fotbal, Chance Liga)",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": "18:00",
-   "place": "",
-   "city": "Hradec Králové",
-   "region": "kralovehradecky",
-   "category": "Sport",
-   "source_categories": "Sport, Fotbal, Chance Liga",
-   "url": "https://www.chanceliga.cz/zapas/8470-hkr-zbr",
-   "source": "fotbal"
-  },
-  {
-   "id": "fotbal-8468-mbl-fkp",
-   "name": "FK Mladá Boleslav – FK Pardubice (fotbal, Chance Liga)",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": "15:00",
-   "place": "",
-   "city": "Mladá Boleslav",
-   "region": "stredocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Fotbal, Chance Liga",
-   "url": "https://www.chanceliga.cz/zapas/8468-mbl-fkp",
-   "source": "fotbal"
-  },
-  {
-   "id": "brno-254749",
-   "name": "Johann Strauss Gala",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Rooseveltova 31/7, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Hudba, Tanec",
-   "url": "https://www.gotobrno.cz/akce/johann-strauss-gala/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-327606",
-   "name": "KRUCIPÜSK, support Better Way",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Šilingrovo nám. 7, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/krucipusk-support-better-way/",
-   "source": "brno"
-  },
-  {
    "id": "brno-329206",
    "name": "NRLG 360° w/ Shmidoo",
    "date_from": "2026-12-12",
@@ -1049,134 +951,6 @@
    "category": "Koncerty",
    "source_categories": "Hudba, Noční život",
    "url": "https://www.gotobrno.cz/akce/nrlg-360-w-shmidoo/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-316790",
-   "name": "PLI – Viktor Černický",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Lazaretní 9, Areál Nové Zbrojovky, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/pli-viktor-cernicky/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-314434",
-   "name": "Pocta Zuzaně Navarové",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Poštovská 450/6, Brno-město, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/pocta-zuzane-navarove/",
-   "source": "brno"
-  },
-  {
-   "id": "fotbal-8467-art-fcb",
-   "name": "SK Artis Brno – FC Baník Ostrava (fotbal, Chance Liga)",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": "15:00",
-   "place": "",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport, Fotbal, Chance Liga",
-   "url": "https://www.chanceliga.cz/zapas/8467-art-fcb",
-   "source": "fotbal"
-  },
-  {
-   "id": "por-plzensky-strakonicky-dudak-premiera-2026-12-12",
-   "name": "Strakonický dudák (premiéra)",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": "19:00",
-   "place": "Velké divadlo",
-   "city": "Plzeň",
-   "region": "plzensky",
-   "category": "Divadlo",
-   "source_categories": "Oficiální program pořadatele",
-   "url": "https://www.djkt.eu/program",
-   "organizer": "Divadlo J. K. Tyla v Plzni",
-   "organizer_url": "https://www.djkt.eu/",
-   "source": "poradatele"
-  },
-  {
-   "id": "brno-331203",
-   "name": "Ten Vánoční Čas",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Jamborova 65, Brno, 61500",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Folklor, Hudba, Tanec, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/ten-vanocni-cas/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-320251",
-   "name": "Vranovský Noční Trail",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "664 32 Vranov-Vranov u Brna, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport",
-   "url": "https://www.gotobrno.cz/akce/vranovsky-nocni-trail-2/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330574",
-   "name": "Vánoce v Lužánkách",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Lidická 50, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanoce-v-luzankach/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-327764",
-   "name": "Vánoční MINT Market ve Wannieck Gallery vol. 2",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Ve Vaňkovce 2, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Festivaly, Vánoce, Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/vanocni-mint-market-ve-wannieck-gallery-vol-2/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331971",
-   "name": "Vánoční ladění – tvořivé vánoční dílničky",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Špilberk 1, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanocni-ladeni-tvorive-vanocni-dilnicky/",
    "source": "brno"
   },
   {
@@ -1192,34 +966,6 @@
    "source_categories": "Hudba, Noční život, Vánoce",
    "url": "https://www.gotobrno.cz/akce/vanocni-oldies-party-u-dvoraku-dj-aaron-jay-a-littlebgabi/",
    "source": "brno"
-  },
-  {
-   "id": "brno-331441",
-   "name": "Workshop KETTLEBELL: Základní techniky",
-   "date_from": "2026-12-12",
-   "date_to": "2026-12-12",
-   "time": null,
-   "place": "Špitálka 37, Brno 602 00",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport",
-   "url": "https://www.gotobrno.cz/akce/workshop-kettlebell-zakladni-techniky/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2930985",
-   "name": "AZ Havířov – HC Frýdek-Místek (hokej, Maxa liga)",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-13",
-   "time": "15:00",
-   "place": "",
-   "city": "Havířov",
-   "region": "moravskoslezsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930985",
-   "source": "hokej"
   },
   {
    "id": "brno-331779",
@@ -1306,20 +1052,6 @@
    "source": "brno"
   },
   {
-   "id": "fotbal-8466-fkj-boh",
-   "name": "FK Jablonec – Bohemians Praha 1905 (fotbal, Chance Liga)",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-13",
-   "time": "15:00",
-   "place": "",
-   "city": "Jablonec nad Nisou",
-   "region": "liberecky",
-   "category": "Sport",
-   "source_categories": "Sport, Fotbal, Chance Liga",
-   "url": "https://www.chanceliga.cz/zapas/8466-fkj-boh",
-   "source": "fotbal"
-  },
-  {
    "id": "brno-330328",
    "name": "Folk team",
    "date_from": "2026-12-13",
@@ -1348,34 +1080,6 @@
    "source": "brno"
   },
   {
-   "id": "hokej-2930988",
-   "name": "HC Baník Sokolov – HC ZUBR Přerov (hokej, Maxa liga)",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-13",
-   "time": "17:00",
-   "place": "",
-   "city": "Sokolov",
-   "region": "karlovarsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930988",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2930983",
-   "name": "HC Dynamo Pardubice B – HC Slavia Praha (hokej, Maxa liga)",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-13",
-   "time": "17:00",
-   "place": "",
-   "city": "",
-   "region": "pardubicky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930983",
-   "source": "hokej"
-  },
-  {
    "id": "brno-188096",
    "name": "Hamlet",
    "date_from": "2026-12-13",
@@ -1388,20 +1092,6 @@
    "source_categories": "Divadlo",
    "url": "https://www.gotobrno.cz/akce/hamlet/",
    "source": "brno"
-  },
-  {
-   "id": "hokej-2930984",
-   "name": "Horácká Slavia Třebíč – HC Dukla Jihlava (hokej, Maxa liga)",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-13",
-   "time": "15:00",
-   "place": "",
-   "city": "Třebíč",
-   "region": "vysocina",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930984",
-   "source": "hokej"
   },
   {
    "id": "brno-331589",
@@ -1418,20 +1108,6 @@
    "source": "brno"
   },
   {
-   "id": "hokej-2930982",
-   "name": "RI OKNA Berani Zlín – HC Tábor (hokej, Maxa liga)",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-13",
-   "time": "16:00",
-   "place": "",
-   "city": "Zlín",
-   "region": "zlinsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930982",
-   "source": "hokej"
-  },
-  {
    "id": "brno-332578",
    "name": "Rybova vánoční mše s cimbálem",
    "date_from": "2026-12-13",
@@ -1444,20 +1120,6 @@
    "source_categories": "Folklor, Hudba, Pro rodiny, Vánoce",
    "url": "https://www.gotobrno.cz/akce/rybova-vanocni-mse-s-cimbalem/",
    "source": "brno"
-  },
-  {
-   "id": "hokej-2930987",
-   "name": "SC Retia Kolín – VHK ROBE Vsetín (hokej, Maxa liga)",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-13",
-   "time": "16:00",
-   "place": "",
-   "city": "Kolín",
-   "region": "stredocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930987",
-   "source": "hokej"
   },
   {
    "id": "fotbal-8469-sig-fcs",
