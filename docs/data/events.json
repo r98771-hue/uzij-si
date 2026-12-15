@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:09:51+01:00",
+ "generated_at": "2026-12-16T00:01:35+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-14T20:09:47+01:00",
-   "count": 333
+   "fetched_at": "2026-12-16T00:01:31+01:00",
+   "count": 331
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -17,8 +17,9 @@
    "url": "https://www.hokej.cz/tipsport-extraliga/zapasy",
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
-   "status": "ok",
+   "status": "stale",
    "fetched_at": "2026-12-14T20:09:50+01:00",
+   "error": "žádné zápasy",
    "count": 261
   },
   "fotbal": {
@@ -28,8 +29,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-14T20:09:51+01:00",
-   "count": 25
+   "fetched_at": "2026-12-16T00:01:35+01:00",
+   "count": 24
   },
   "poradatele": {
    "short_name": "web pořadatele",
@@ -38,7 +39,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-14T20:09:51+01:00",
+   "fetched_at": "2026-12-16T00:01:35+01:00",
    "count": 1
   }
  },
@@ -534,20 +535,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-325194",
-   "name": "Za vědou a technikou do TMB V",
-   "date_from": "2026-10-13",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Purkyňova 2950/105, Brno-Brno-Královo Pole, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/za-vedou-a-technikou-do-tmb-v/",
-   "source": "brno"
-  },
-  {
    "id": "brno-325550",
    "name": "Douglas – král silnic",
    "date_from": "2026-10-14",
@@ -940,48 +927,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-330328",
-   "name": "Folk team",
-   "date_from": "2026-12-13",
-   "date_to": "2026-12-14",
-   "time": null,
-   "place": "Poštovská 450/6, Brno-město, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/folk-team-2/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-188079",
-   "name": "(R)Evoluce – kabaret o budoucnosti",
-   "date_from": "2026-12-14",
-   "date_to": "2026-12-14",
-   "time": null,
-   "place": "Zelný trh 313/4, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Hudba",
-   "url": "https://www.gotobrno.cz/akce/revoluce/",
-   "source": "brno"
-  },
-  {
-   "id": "fotbal-8465-tep-acs",
-   "name": "FK Teplice – AC Sparta Praha (fotbal, Chance Liga)",
-   "date_from": "2026-12-14",
-   "date_to": "2026-12-14",
-   "time": "19:00",
-   "place": "",
-   "city": "Teplice",
-   "region": "ustecky",
-   "category": "Sport",
-   "source_categories": "Sport, Fotbal, Chance Liga",
-   "url": "https://www.chanceliga.cz/zapas/8465-tep-acs",
-   "source": "fotbal"
-  },
-  {
    "id": "brno-332897",
    "name": "Kroužek Lab: Komunitní kroužky pro dospělé i studenty",
    "date_from": "2026-12-14",
@@ -993,188 +938,6 @@
    "category": "Ostatní",
    "source_categories": "Pro rodiny, Veletrhy / vzdělávací",
    "url": "https://www.gotobrno.cz/akce/krouzek-lab-komunitni-krouzky-pro-dospele-i-studenty/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-328669",
-   "name": "Malý princ",
-   "date_from": "2026-12-14",
-   "date_to": "2026-12-14",
-   "time": null,
-   "place": "Václavská 10, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/maly-princ-13/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330228",
-   "name": "Movie Monday: Little Women (2019) | Filmový pondělek",
-   "date_from": "2026-12-14",
-   "date_to": "2026-12-14",
-   "time": null,
-   "place": "Kounicova 65a, Veveří, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/movie-monday-little-women-2019-filmovy-pondelek/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331735",
-   "name": "Po šichtě do HaDi –⁠⁠⁠⁠⁠⁠ karaoke night",
-   "date_from": "2026-12-14",
-   "date_to": "2026-12-14",
-   "time": null,
-   "place": "Poštovská 8d, Brno-město, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/po-sichte-do-hadi-%e2%81%a0%e2%81%a0%e2%81%a0%e2%81%a0%e2%81%a0%e2%81%a0-karaoke-night/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331946",
-   "name": "Silent disco – KLUZIŠTĚ VODOVA",
-   "date_from": "2026-12-14",
-   "date_to": "2026-12-14",
-   "time": null,
-   "place": "Vodova 336/108, 612 00 Brno-Královo Pole",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Pro rodiny, Sport, Tanec",
-   "url": "https://www.gotobrno.cz/akce/silent-disco-kluziste-vodova/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-329911",
-   "name": "provázek.kino – Anatomie pádu",
-   "date_from": "2026-12-14",
-   "date_to": "2026-12-14",
-   "time": null,
-   "place": "Zelný trh 294/9, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Noční život, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/provazek-kino-anatomie-padu/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-332173",
-   "name": "KALLE + KATASTR (křest)",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Sukova 4, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/kalle-katastr-krest/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-332824",
-   "name": "Klub anonymních ekonomů + nevánoční karaoke večírek",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Kounicova 22, 616 00",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/klub-anonymnich-ekonomu-nevanocni-karaoke-vecirek/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-328674",
-   "name": "Malý princ",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Václavská 10, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/maly-princ-12/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330845",
-   "name": "Plautilla Bricci: malířka a „prima donna“ barokní architektury",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Kobližná 4, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/plautilla-bricci-malirka-a-prima-donna-barokni-architektury/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330701",
-   "name": "Veni, veni Emmanuel",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "nám. Republiky 1200, 614 00 Brno-sever-Husovice",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/veni-veni-emmanuel/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-332478",
-   "name": "Vánoční jarmark ve Vesně",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Údolní 10, 602 00 Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanocni-jarmark-ve-vesne/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-227234",
-   "name": "Ze života hmyzu",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Malinovského náměstí 1, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/ze-zivota-hmyzu/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-329919",
-   "name": "provázek.kino – Milost",
-   "date_from": "2026-12-15",
-   "date_to": "2026-12-15",
-   "time": null,
-   "place": "Zelný trh 294/9, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Noční život, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/provazek-kino-milost/",
    "source": "brno"
   },
   {
@@ -1542,6 +1305,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-332965",
+   "name": "Martinus Running Club: Poslední letošní výběh",
+   "date_from": "2026-12-17",
+   "date_to": "2026-12-17",
+   "time": null,
+   "place": "Mečová 2, 602 00 Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Sport",
+   "source_categories": "Literatura, Sport",
+   "url": "https://www.gotobrno.cz/akce/martinus-running-club-posledni-letosni-vybeh/",
+   "source": "brno"
+  },
+  {
    "id": "brno-227193",
    "name": "Maryša",
    "date_from": "2026-12-17",
@@ -1709,6 +1486,20 @@
    "category": "Divadlo",
    "source_categories": "Divadlo",
    "url": "https://www.gotobrno.cz/akce/divoka-kachna/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333092",
+   "name": "Dust in the Groove – Sounds of Poschiavo II",
+   "date_from": "2026-12-18",
+   "date_to": "2026-12-18",
+   "time": null,
+   "place": "Botanická 590/1, 602 00 Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Hudba",
+   "url": "https://www.gotobrno.cz/akce/dust-in-the-groove-sounds-of-poschiavo-ii/",
    "source": "brno"
   },
   {
@@ -2636,6 +2427,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-333097",
+   "name": "Vánoce v brněnské katedrále",
+   "date_from": "2026-12-24",
+   "date_to": "2027-01-10",
+   "time": null,
+   "place": "",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Hudba, Pro rodiny",
+   "url": "https://www.gotobrno.cz/akce/vanoce-v-brnenske-katedrale-2/",
+   "source": "brno"
+  },
+  {
    "id": "brno-330352",
    "name": "Christmas night fever",
    "date_from": "2026-12-25",
@@ -3364,6 +3169,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-333110",
+   "name": "Silvestr ve Flanku",
+   "date_from": "2026-12-31",
+   "date_to": "2027-01-01",
+   "time": null,
+   "place": "Botanická 72 602 00 Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Gastronomické, Hudba, Noční život",
+   "url": "https://www.gotobrno.cz/akce/silvestr-ve-flanku/",
+   "source": "brno"
+  },
+  {
    "id": "brno-330366",
    "name": "Silvestrovské Na stojáka – Original stand up comedy show",
    "date_from": "2026-12-31",
@@ -3980,6 +3799,20 @@
    "source": "hokej"
   },
   {
+   "id": "brno-333024",
+   "name": "Ochoč si AI – celodenní praktický workshop",
+   "date_from": "2027-01-08",
+   "date_to": "2027-01-08",
+   "time": null,
+   "place": "Antonína Procházky 9/5, 623 00 Brno-Kohoutovice",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Ostatní",
+   "source_categories": "Veletrhy / vzdělávací",
+   "url": "https://www.gotobrno.cz/akce/ochoc-si-ai-celodenni-prakticky-workshop/",
+   "source": "brno"
+  },
+  {
    "id": "brno-313556",
    "name": "Štěpán Rak & hosté",
    "date_from": "2027-01-08",
@@ -4457,7 +4290,7 @@
   },
   {
    "id": "brno-301672",
-   "name": "Mucha, Mucha, Mucha – komedie",
+   "name": "Mucha, Mucha, Mucha – bizarní komedie",
    "date_from": "2027-01-13",
    "date_to": "2027-01-13",
    "time": null,
@@ -6752,6 +6585,34 @@
    "source": "hokej"
   },
   {
+   "id": "brno-333029",
+   "name": "Rozžij knihu!",
+   "date_from": "2027-02-04",
+   "date_to": "2027-02-04",
+   "time": null,
+   "place": "Mikro-teatro, Václavská 10, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Literatura, Pro rodiny",
+   "url": "https://www.gotobrno.cz/akce/rozzij-knihu-6/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333034",
+   "name": "Vypravěčský čtvrtek",
+   "date_from": "2027-02-04",
+   "date_to": "2027-02-04",
+   "time": null,
+   "place": "Mikro-teatro, Václavská 10, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo",
+   "url": "https://www.gotobrno.cz/akce/vypravecsky-ctvrtek/",
+   "source": "brno"
+  },
+  {
    "id": "hokej-2928560",
    "name": "BK Mladá Boleslav – HC VÍTKOVICE RIDERA (hokej, Tipsport extraliga)",
    "date_from": "2027-02-05",
@@ -6890,6 +6751,20 @@
    "source_categories": "Sport, Fotbal, Chance Liga",
    "url": "https://www.chanceliga.cz/zapas/8479-fcs-plz",
    "source": "fotbal"
+  },
+  {
+   "id": "brno-333039",
+   "name": "Co šeptají stromy?",
+   "date_from": "2027-02-06",
+   "date_to": "2027-02-06",
+   "time": null,
+   "place": "Mikro-teatro, Václavská 10, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo",
+   "url": "https://www.gotobrno.cz/akce/co-septaji-stromy/",
+   "source": "brno"
   },
   {
    "id": "fotbal-8483-hkr-lib",
@@ -7382,6 +7257,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-333044",
+   "name": "Vrbky se nám zelenají",
+   "date_from": "2027-02-09",
+   "date_to": "2027-02-09",
+   "time": null,
+   "place": "Mikro-teatro, Václavská 10, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo",
+   "url": "https://www.gotobrno.cz/akce/vrbky-se-nam-zelenaji-6/",
+   "source": "brno"
+  },
+  {
    "id": "brno-317929",
    "name": "JOHN BUTT ZA CEMBALEM A U VARHAN",
    "date_from": "2027-02-10",
@@ -7421,6 +7310,20 @@
    "category": "Ostatní",
    "source_categories": "Komentované prohlídky, Pro rodiny, Veletrhy / vzdělávací",
    "url": "https://www.gotobrno.cz/akce/prednasky-podzemi-pribehy-pravekych-lidi/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333049",
+   "name": "Divadlo Kamishibai: Pasáček a vlk",
+   "date_from": "2027-02-12",
+   "date_to": "2027-02-12",
+   "time": null,
+   "place": "Mikro-teatro, Václavská 10, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo",
+   "url": "https://www.gotobrno.cz/akce/divadlo-kamishibai-pasacek-a-vlk/",
    "source": "brno"
   },
   {
@@ -7592,6 +7495,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-333054",
+   "name": "Madremonte",
+   "date_from": "2027-02-14",
+   "date_to": "2027-02-14",
+   "time": null,
+   "place": "Mikro-teatro, Václavská 10, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo",
+   "url": "https://www.gotobrno.cz/akce/madremonte-5/",
+   "source": "brno"
+  },
+  {
    "id": "brno-281717",
    "name": "O5 a Radeček",
    "date_from": "2027-02-14",
@@ -7645,6 +7562,20 @@
    "category": "Divadlo",
    "source_categories": "Divadlo, Folklor, Hudba, Noční život",
    "url": "https://www.gotobrno.cz/akce/hrdza-slovensko/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333059",
+   "name": "Malý princ 5+",
+   "date_from": "2027-02-16",
+   "date_to": "2027-02-16",
+   "time": null,
+   "place": "Mikro-teatro, Václavská 10, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo",
+   "url": "https://www.gotobrno.cz/akce/maly-princ-5-4/",
    "source": "brno"
   },
   {
@@ -8051,6 +7982,20 @@
    "category": "Koncerty",
    "source_categories": "Hudba, Pro rodiny",
    "url": "https://www.gotobrno.cz/akce/jak-to-znelo-kdysi/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-332974",
+   "name": "Smejko a Tanculienka – Z rozprávky do rozprávky",
+   "date_from": "2027-03-20",
+   "date_to": "2027-03-20",
+   "time": null,
+   "place": "Jamborova 65, 615 00 Brno-Židenice",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Pro rodiny",
+   "url": "https://www.gotobrno.cz/akce/smejko-a-tanculienka-z-rozpravky-do-rozpravky/",
    "source": "brno"
   },
   {
@@ -8667,6 +8612,20 @@
    "category": "Koncerty",
    "source_categories": "Festivaly, Hudba, Noční život",
    "url": "https://www.gotobrno.cz/akce/pop-messe-2027/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333005",
+   "name": "MEDIEVAL NIGHT pod širým nebem 2027",
+   "date_from": "2027-08-07",
+   "date_to": "2027-08-07",
+   "time": null,
+   "place": "Špilberk, 602 00 Brno-střed",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Festivaly, Hudba, Noční život",
+   "url": "https://www.gotobrno.cz/akce/medieval-night-pod-sirym-nebem-2027/",
    "source": "brno"
   },
   {
