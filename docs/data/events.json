@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:20:27+01:00",
+ "generated_at": "2026-12-17T10:45:58+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-16T15:20:23+01:00",
-   "count": 331
+   "fetched_at": "2026-12-17T10:45:55+01:00",
+   "count": 328
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -20,7 +20,7 @@
    "status": "stale",
    "fetched_at": "2026-12-14T20:09:50+01:00",
    "error": "žádné zápasy",
-   "count": 261
+   "count": 253
   },
   "fotbal": {
    "short_name": "chanceliga.cz",
@@ -29,7 +29,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-16T15:20:27+01:00",
+   "fetched_at": "2026-12-17T10:45:58+01:00",
    "count": 24
   },
   "poradatele": {
@@ -39,7 +39,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-16T15:20:27+01:00",
+   "fetched_at": "2026-12-17T10:45:58+01:00",
    "count": 1
   }
  },
@@ -857,20 +857,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-330895",
-   "name": "Adventní dílny pro rodiče s dětmi",
-   "date_from": "2026-12-07",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Ječnáa 29a, Brno-Řečkovice",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/adventni-dilny-pro-rodice-s-detmi/",
-   "source": "brno"
-  },
-  {
    "id": "brno-332149",
    "name": "Děti a zima ve vizuální kultuře",
    "date_from": "2026-12-07",
@@ -941,255 +927,17 @@
    "source": "brno"
   },
   {
-   "id": "hokej-2928411",
-   "name": "Bílí Tygři Liberec – Banes Motor Č. Budějovice (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "18:00",
-   "place": "",
-   "city": "Liberec",
-   "region": "liberecky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928411",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2930990",
-   "name": "HC Dukla Jihlava – RI OKNA Berani Zlín (hokej, Maxa liga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "17:30",
-   "place": "",
-   "city": "Jihlava",
-   "region": "vysocina",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930990",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2930994",
-   "name": "HC Frýdek-Místek – HC Dynamo Pardubice B (hokej, Maxa liga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "17:00",
-   "place": "",
-   "city": "Frýdek-Místek",
-   "region": "moravskoslezsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930994",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2930989",
-   "name": "HC Slavia Praha – Horácká Slavia Třebíč (hokej, Maxa liga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "18:00",
-   "place": "",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930989",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2930992",
-   "name": "HC Tábor – SC Retia Kolín (hokej, Maxa liga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "18:00",
-   "place": "",
-   "city": "Tábor",
-   "region": "jihocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930992",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2930993",
-   "name": "HC ZUBR Přerov – HC Stadion Litoměřice (hokej, Maxa liga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "17:30",
-   "place": "",
-   "city": "Přerov",
-   "region": "olomoucky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930993",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-328911",
-   "name": "Hudební večery u Herdanů: Karel Ančerl neznámý",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
+   "id": "brno-333183",
+   "name": "Josef Polášek (1899–1946). Architektonické dílo.",
+   "date_from": "2026-12-15",
+   "date_to": "2027-02-28",
    "time": null,
-   "place": "Hlinky 117/46, Brno",
+   "place": "Špilberk 1, 602 00 Brno-střed, Česko",
    "city": "Brno",
    "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/hudebni-vecery-u-herdanu-karel-ancerl-neznamy/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330861",
-   "name": "Jaroslav Bartík: Pravěká tajemství Stránské skály pohledem nejnovějších archeologických výzkumů",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Kobližná 4, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/jaroslav-bartik-praveka-tajemstvi-stranske-skaly-pohledem-nejnovejsich-archeologickych-vyzkumu/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-308430",
-   "name": "Klíčová slova románu: hranice, lítost, idyla",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Kounicova 65a, Veveří, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Literatura",
-   "url": "https://www.gotobrno.cz/akce/klicova-slova-romanu-hranice-litost-idyla/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-314442",
-   "name": "Michal Prokop Trio",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Poštovská 450/6, Brno-město, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/michal-prokop-trio/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2930995",
-   "name": "Piráti Chomutov – AZ Havířov (hokej, Maxa liga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "17:30",
-   "place": "",
-   "city": "Chomutov",
-   "region": "ustecky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930995",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-312253",
-   "name": "Písňový recitál Pavly Vykopalové",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Janáčkovo divadlo, Rooseveltova, Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Hudba, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/pisnovy-recital-pavly-vykopalove/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-327813",
-   "name": "Stíny pod věží – repríza",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Kounicova 686, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/stiny-pod-vezi-repriza/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-332179",
-   "name": "The Wilderness + Vydrapená Bužírka Punk System + Divadlo Láhev",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Sukova 4, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/the-wilderness-vydrapena-buzirka-punk-system-divadlo-lahev/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2930991",
-   "name": "VHK ROBE Vsetín – HC Baník Sokolov (hokej, Maxa liga)",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": "17:30",
-   "place": "",
-   "city": "Vsetín",
-   "region": "zlinsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2930991",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-331730",
-   "name": "oBCOvání s dUCHEM Václava Havla",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Hanácká 448/38, 620 00 Brno-Tuřany",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/obcovani-s-duchem-vaclava-havla/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330002",
-   "name": "provázek.kino – Minotaur",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Zelný trh 294/9, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Noční život, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/provazek-kino-minotaur/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330189",
-   "name": "Čtenářský klub KMK – Pomalost",
-   "date_from": "2026-12-16",
-   "date_to": "2026-12-16",
-   "time": null,
-   "place": "Kounicova 65a, Veveří, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Literatura, Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/ctenarsky-klub-kmk-pomalost-4/",
+   "category": "Výstavy a galerie",
+   "source_categories": "Výstava",
+   "url": "https://www.gotobrno.cz/akce/josef-polasek-1899-1946-architektonicke-dilo/",
    "source": "brno"
   },
   {
@@ -1288,6 +1036,20 @@
    "category": "Koncerty",
    "source_categories": "Hudba",
    "url": "https://www.gotobrno.cz/akce/jam-session-5/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333177",
+   "name": "Když vila patřila dětem",
+   "date_from": "2026-12-17",
+   "date_to": "2027-12-31",
+   "time": null,
+   "place": "Špilberk 210/1, Brno-Brno-střed, Česko",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Výstavy a galerie",
+   "source_categories": "Pro rodiny, Výstava",
+   "url": "https://www.gotobrno.cz/akce/kdyz-vila-patrila-detem/",
    "source": "brno"
   },
   {
@@ -1400,6 +1162,20 @@
    "category": "Výstavy a galerie",
    "source_categories": "Výstava",
    "url": "https://www.gotobrno.cz/akce/treasures-for-giants-gvantsa-jishkariani/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333139",
+   "name": "Tvoření napříč kulturami | Ornamenty, kaligrafie a řemesla světa",
+   "date_from": "2026-12-17",
+   "date_to": "2026-12-17",
+   "time": null,
+   "place": "Konečného náměstí 1019/2a, 602 00 Brno-střed",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Ostatní",
+   "source_categories": "Pro rodiny",
+   "url": "https://www.gotobrno.cz/akce/tvoreni-napric-kulturami-ornamenty-kaligrafie-a-remesla-sveta/",
    "source": "brno"
   },
   {
@@ -2397,6 +2173,20 @@
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928457",
    "source": "hokej"
+  },
+  {
+   "id": "brno-333175",
+   "name": "Noc garážových kapel | FINÁLE",
+   "date_from": "2026-12-22",
+   "date_to": "2026-12-22",
+   "time": null,
+   "place": "Štefánikova 836/1, 602 00 Brno-střed-Veveří",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Hudba",
+   "url": "https://www.gotobrno.cz/akce/noc-garazovych-kapel-finale/",
+   "source": "brno"
   },
   {
    "id": "brno-328410",
@@ -4149,6 +3939,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-333118",
+   "name": "Stoleté české a moravské pivovary",
+   "date_from": "2027-01-11",
+   "date_to": "2027-01-11",
+   "time": null,
+   "place": "",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Ostatní",
+   "source_categories": "Veletrhy / vzdělávací",
+   "url": "https://www.gotobrno.cz/akce/stolete-ceske-a-moravske-pivovary/",
+   "source": "brno"
+  },
+  {
    "id": "brno-332284",
    "name": "DNA",
    "date_from": "2027-01-12",
@@ -4415,6 +4219,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-333123",
+   "name": "Přednáška: Sicilská Odyssea / Jan E. Svatoš",
+   "date_from": "2027-01-14",
+   "date_to": "2027-01-14",
+   "time": null,
+   "place": "Kounicova 65a, Veveří, Brno, Česko",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Ostatní",
+   "source_categories": "Veletrhy / vzdělávací",
+   "url": "https://www.gotobrno.cz/akce/prednaska-sicilska-odyssea-jan-e-svatos/",
+   "source": "brno"
+  },
+  {
    "id": "brno-317722",
    "name": "ÓDA NA PLUTONIUM & AMELIA",
    "date_from": "2027-01-14",
@@ -4511,6 +4329,20 @@
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928503",
    "source": "hokej"
+  },
+  {
+   "id": "brno-333113",
+   "name": "LIBRARY MAXXING: Nová energie pro knihovny a knihobudky od studentů FA VUT",
+   "date_from": "2027-01-15",
+   "date_to": "2027-02-15",
+   "time": null,
+   "place": "",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Ostatní",
+   "source_categories": "Veletrhy / vzdělávací",
+   "url": "https://www.gotobrno.cz/akce/library-maxxing-nova-energie-pro-knihovny-a-knihobudky-od-studentu-fa-vut/",
+   "source": "brno"
   },
   {
    "id": "hokej-2928504",
@@ -5043,6 +4875,20 @@
    "source_categories": "Sport, Hokej, Maxa liga",
    "url": "https://www.hokej.cz/zapas/2931067",
    "source": "hokej"
+  },
+  {
+   "id": "brno-333128",
+   "name": "Beseda s Tomášem Kučerovským: Města a sny – příběhy nepostavených staveb",
+   "date_from": "2027-01-20",
+   "date_to": "2027-01-20",
+   "time": null,
+   "place": "",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Ostatní",
+   "source_categories": "Veletrhy / vzdělávací",
+   "url": "https://www.gotobrno.cz/akce/beseda-s-tomasem-kucerovskym-mesta-a-sny-pribehy-nepostavenych-staveb/",
+   "source": "brno"
   },
   {
    "id": "hokej-2931072",
