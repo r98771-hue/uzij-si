@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:33:12+01:00",
+ "generated_at": "2026-12-19T10:10:22+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-18T10:33:07+01:00",
-   "count": 317
+   "fetched_at": "2026-12-19T10:10:19+01:00",
+   "count": 308
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -20,7 +20,7 @@
    "status": "stale",
    "fetched_at": "2026-12-14T20:09:50+01:00",
    "error": "žádné zápasy",
-   "count": 250
+   "count": 245
   },
   "fotbal": {
    "short_name": "chanceliga.cz",
@@ -29,7 +29,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-18T10:33:12+01:00",
+   "fetched_at": "2026-12-19T10:10:22+01:00",
    "count": 24
   },
   "poradatele": {
@@ -39,7 +39,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-18T10:33:12+01:00",
+   "fetched_at": "2026-12-19T10:10:22+01:00",
    "count": 0
   }
  },
@@ -927,199 +927,17 @@
    "source": "brno"
   },
   {
-   "id": "brno-331456",
-   "name": "Vánoční hvězda na Vlněně",
-   "date_from": "2026-12-17",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "Vlněna 5, 60200",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Festivaly, Hudba, Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanocni-hvezda-na-vlnene/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2928438",
-   "name": "Banes Motor Č. Budějovice – BK Mladá Boleslav (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": "17:30",
-   "place": "",
-   "city": "České Budějovice",
-   "region": "jihocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928438",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-330339",
-   "name": "Botox",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
+   "id": "brno-330346",
+   "name": "AC/DC Tribute Pardubice",
+   "date_from": "2026-12-19",
+   "date_to": "2026-12-19",
    "time": null,
    "place": "Poštovská 450/6, Brno-město, 602 00 Brno-Brno-střed, Česko",
    "city": "Brno",
    "region": "jihomoravsky",
    "category": "Koncerty",
    "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/botox/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-268614",
-   "name": "Divoká kachna",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "Malinovského náměstí 1, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/divoka-kachna/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-333092",
-   "name": "Dust in the Groove – Sounds of Poschiavo II",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "Botanická 590/1, 602 00 Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/dust-in-the-groove-sounds-of-poschiavo-ii/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2928437",
-   "name": "HC Dynamo Pardubice – Mountfield HK (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": "18:00",
-   "place": "",
-   "city": "Pardubice",
-   "region": "pardubicky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928437",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928440",
-   "name": "HC Kometa Brno – HC VERVA Litvínov (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": "18:00",
-   "place": "",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928440",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928439",
-   "name": "HC Olomouc – HC Sparta Praha (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": "18:00",
-   "place": "",
-   "city": "Olomouc",
-   "region": "olomoucky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928439",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928443",
-   "name": "HC Škoda Plzeň – Bílí Tygři Liberec (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": "17:30",
-   "place": "",
-   "city": "Plzeň",
-   "region": "plzensky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928443",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-203782",
-   "name": "Obraz – konverzační komedie",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "divadlo reduta",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/obraz/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-332019",
-   "name": "Odpoledne portugalských vánočních chutí s Josém: pastely&dezerty",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "Kounicova 23, 60200, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Gastronomické",
-   "url": "https://www.gotobrno.cz/akce/odpoledne-portugalskych-vanocnich-chuti-s-josem-pastelydezerty/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331951",
-   "name": "Silent disco – BRUSLENÍ ZA LUŽÁNKAMI",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "Sportovní 347/2, 602 00 Brno-Královo Pole, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Pro rodiny, Sport, Tanec, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/silent-disco-brusleni-za-luzankami/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-332741",
-   "name": "Štěpán Filípek Quartet: Vánoční koncert",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "Radnická 8, 60200, Brno-Střed",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/stepan-filipek-quartet-vanocni-koncert/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-329790",
-   "name": "Živý betlém",
-   "date_from": "2026-12-18",
-   "date_to": "2026-12-18",
-   "time": null,
-   "place": "Jungmannova 1084, Kuřim",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/zivy-betlem-5/",
+   "url": "https://www.gotobrno.cz/akce/ac-dc-tribute-pardubice-4/",
    "source": "brno"
   },
   {
@@ -1134,20 +952,6 @@
    "category": "Koncerty",
    "source_categories": "Hudba",
    "url": "https://www.gotobrno.cz/akce/ac-dc-tribute-pardubice-3/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-330346",
-   "name": "AC/DC Tribute Pardubice",
-   "date_from": "2026-12-19",
-   "date_to": "2026-12-19",
-   "time": null,
-   "place": "Poštovská 450/6, Brno-město, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/ac-dc-tribute-pardubice-4/",
    "source": "brno"
   },
   {
