@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:09:20+01:00",
+ "generated_at": "2026-12-23T10:56:04+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-22T11:09:17+01:00",
-   "count": 298
+   "fetched_at": "2026-12-23T10:56:00+01:00",
+   "count": 292
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -20,7 +20,7 @@
    "status": "stale",
    "fetched_at": "2026-12-14T20:09:50+01:00",
    "error": "žádné zápasy",
-   "count": 224
+   "count": 218
   },
   "fotbal": {
    "short_name": "chanceliga.cz",
@@ -29,7 +29,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-22T11:09:20+01:00",
+   "fetched_at": "2026-12-23T10:56:04+01:00",
    "count": 32
   },
   "poradatele": {
@@ -39,7 +39,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-22T11:09:20+01:00",
+   "fetched_at": "2026-12-23T10:56:04+01:00",
    "count": 0
   }
  },
@@ -409,34 +409,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-322864",
-   "name": "Jumping",
-   "date_from": "2026-09-30",
-   "date_to": "2026-12-22",
-   "time": null,
-   "place": "6, Václavská 237, Staré Brno, 603 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport",
-   "url": "https://www.gotobrno.cz/akce/jumping/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-322857",
-   "name": "Tancem v kondici",
-   "date_from": "2026-09-30",
-   "date_to": "2026-12-22",
-   "time": null,
-   "place": "6, Václavská 237, Staré Brno, 603 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport, Tanec",
-   "url": "https://www.gotobrno.cz/akce/tancem-v-kondici/",
-   "source": "brno"
-  },
-  {
    "id": "brno-330536",
    "name": "Wanko: “vždycky jsme byli Brňáci”",
    "date_from": "2026-10-01",
@@ -549,20 +521,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-321762",
-   "name": "České literární almanachy od konce 18. století do roku 1945",
-   "date_from": "2026-10-20",
-   "date_to": "2026-12-22",
-   "time": null,
-   "place": "Kounicova 65a, Veveří, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/ceske-literarni-almanachy-od-konce-18-stoleti-do-roku-1945/",
-   "source": "brno"
-  },
-  {
    "id": "brno-323606",
    "name": "MOTOCYKLY / 6 strojů brněnské historie",
    "date_from": "2026-10-22",
@@ -644,20 +602,6 @@
    "category": "Ostatní",
    "source_categories": "Gastronomické, Pro rodiny, TOP akce, Vánoce",
    "url": "https://www.gotobrno.cz/akce/vanoce-na-naplavce/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-323751",
-   "name": "Vánoční jedličky v květináči: Vraťte jedli zpět do lesů",
-   "date_from": "2026-11-16",
-   "date_to": "2026-12-22",
-   "time": null,
-   "place": "Pekařská, Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Pro rodiny, Vánoce, Veletrhy / vzdělávací",
-   "url": "https://www.gotobrno.cz/akce/vanocni-jedlicky-v-kvetinaci-vratte-jedli-zpet-do-lesu/",
    "source": "brno"
   },
   {
@@ -924,118 +868,6 @@
    "category": "Výstavy a galerie",
    "source_categories": "Výstava",
    "url": "https://www.gotobrno.cz/akce/rilkeorte-vystava-v-moravske-zemske-knihovne/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2928454",
-   "name": "Banes Motor Č. Budějovice – HC Olomouc (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": "17:30",
-   "place": "",
-   "city": "České Budějovice",
-   "region": "jihocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928454",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928456",
-   "name": "Bílí Tygři Liberec – Rytíři Kladno (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": "18:00",
-   "place": "",
-   "city": "Liberec",
-   "region": "liberecky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928456",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-332599",
-   "name": "CELLO REPUBLIC",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": null,
-   "place": "Šilingrovo nám. 7, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/cello-republic/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2928452",
-   "name": "HC Dynamo Pardubice – BYD Energie Karlovy Vary (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": "18:00",
-   "place": "",
-   "city": "Pardubice",
-   "region": "pardubicky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928452",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928451",
-   "name": "HC Kometa Brno – Mountfield HK (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": "18:00",
-   "place": "",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928451",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928455",
-   "name": "HC Sparta Praha – BK Mladá Boleslav (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": "18:30",
-   "place": "",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928455",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928457",
-   "name": "HC VÍTKOVICE RIDERA – HC VERVA Litvínov (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": "17:30",
-   "place": "",
-   "city": "Ostrava",
-   "region": "moravskoslezsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928457",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-333175",
-   "name": "Noc garážových kapel | FINÁLE",
-   "date_from": "2026-12-22",
-   "date_to": "2026-12-22",
-   "time": null,
-   "place": "Štefánikova 836/1, 602 00 Brno-střed-Veveří",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/noc-garazovych-kapel-finale/",
    "source": "brno"
   },
   {
