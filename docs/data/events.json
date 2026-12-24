@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:56:04+01:00",
+ "generated_at": "2026-12-24T11:18:08+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-23T10:56:00+01:00",
-   "count": 292
+   "fetched_at": "2026-12-24T11:18:04+01:00",
+   "count": 291
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -29,7 +29,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-23T10:56:04+01:00",
+   "fetched_at": "2026-12-24T11:18:08+01:00",
    "count": 32
   },
   "poradatele": {
@@ -39,7 +39,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-23T10:56:04+01:00",
+   "fetched_at": "2026-12-24T11:18:08+01:00",
    "count": 0
   }
  },
@@ -619,20 +619,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-326279",
-   "name": "Vánoční SIESTA BISTRO",
-   "date_from": "2026-11-19",
-   "date_to": "2026-12-23",
-   "time": null,
-   "place": "Husova 200/16, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Gastronomické, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanocni-siesta-bistro/",
-   "source": "brno"
-  },
-  {
    "id": "brno-330390",
    "name": "GALERIE V: VÁNOCE UMĚNÍ EMOCE",
    "date_from": "2026-11-23",
@@ -675,34 +661,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-214017",
-   "name": "Brněnské Vánoce",
-   "date_from": "2026-11-27",
-   "date_to": "2026-12-23",
-   "time": null,
-   "place": "nám. Svobody 19, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Festivaly, Gastronomické, Hudba, Noční život, Pro rodiny, TOP akce, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/brnenske-vanoce-2/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-288503",
-   "name": "Gourmet Vánoce na nádvoří Staré radnice",
-   "date_from": "2026-11-27",
-   "date_to": "2026-12-23",
-   "time": null,
-   "place": "Radnická 8, Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Gastronomické, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/gourmet-vanoce-na-nadvori-stare-radnice/",
-   "source": "brno"
-  },
-  {
    "id": "brno-329302",
    "name": "Šťastné a vědecké | vánoční science show",
    "date_from": "2026-11-28",
@@ -714,20 +672,6 @@
    "category": "Ostatní",
    "source_categories": "Pro rodiny, Vánoce, Veletrhy / vzdělávací",
    "url": "https://www.gotobrno.cz/akce/stastne-a-vedecke-vanocni-science-show/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331594",
-   "name": "CHRISTMAS CHEERS",
-   "date_from": "2026-11-29",
-   "date_to": "2026-12-23",
-   "time": null,
-   "place": "Rullerovo nábřeží - brněnská náplavka, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Gastronomické, Pro rodiny",
-   "url": "https://www.gotobrno.cz/akce/christmas-cheers/",
    "source": "brno"
   },
   {
@@ -868,34 +812,6 @@
    "category": "Výstavy a galerie",
    "source_categories": "Výstava",
    "url": "https://www.gotobrno.cz/akce/rilkeorte-vystava-v-moravske-zemske-knihovne/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-328410",
-   "name": "Jakub Jan Ryba: Česká mše vánoční",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "time": null,
-   "place": "Poštovská 8d, Brno-město, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/jakub-jan-ryba-ceska-mse-vanocni-2/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-293866",
-   "name": "Tradiční Vánoce na radnici",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "time": null,
-   "place": "",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Hudba, Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/tradicni-vanoce-na-radnici/",
    "source": "brno"
   },
   {
@@ -1135,6 +1051,20 @@
    "source_categories": "Sport, Hokej, Maxa liga",
    "url": "https://www.hokej.cz/zapas/2931010",
    "source": "hokej"
+  },
+  {
+   "id": "brno-333519",
+   "name": "O čtvrtém mudrci – vánoční koncert VUS Ondráš",
+   "date_from": "2026-12-27",
+   "date_to": "2026-12-27",
+   "time": null,
+   "place": "Petrov 9, Brno 602 00",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Folklor, Hudba, Pro rodiny, Vánoce",
+   "url": "https://www.gotobrno.cz/akce/o-ctvrtem-mudrci-vanocni-koncert-vus-ondras/",
+   "source": "brno"
   },
   {
    "id": "hokej-2931013",
@@ -2271,6 +2201,20 @@
    "source": "hokej"
   },
   {
+   "id": "brno-333542",
+   "name": "Komentovaná prohlídka v kostele sv. Jakuba",
+   "date_from": "2027-01-08",
+   "date_to": "2027-01-08",
+   "time": null,
+   "place": "Jakubské náměstí",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Výstavy a galerie",
+   "source_categories": "Komentované prohlídky, Pro rodiny, Výstava",
+   "url": "https://www.gotobrno.cz/akce/komentovana-prohlidka-v-kostele-sv-jakuba-4/",
+   "source": "brno"
+  },
+  {
    "id": "brno-330754",
    "name": "Malý princ 5+",
    "date_from": "2027-01-08",
@@ -2971,6 +2915,20 @@
    "source": "brno"
   },
   {
+   "id": "brno-333529",
+   "name": "Soprán a kytara: Vladislav Bláha a Viera Gulázsi Maňásková – Novoroční koncert",
+   "date_from": "2027-01-14",
+   "date_to": "2027-01-14",
+   "time": null,
+   "place": "Křížová 88/24 603 00 Brno-střed",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Koncerty",
+   "source_categories": "Hudba",
+   "url": "https://www.gotobrno.cz/akce/sopran-a-kytara-vladislav-blaha-a-viera-gulazsi-manaskova-novorocni-koncert/",
+   "source": "brno"
+  },
+  {
    "id": "brno-317722",
    "name": "ÓDA NA PLUTONIUM & AMELIA",
    "date_from": "2027-01-14",
@@ -3109,6 +3067,20 @@
    "source_categories": "Sport, Hokej, Maxa liga",
    "url": "https://www.hokej.cz/zapas/2931056",
    "source": "hokej"
+  },
+  {
+   "id": "brno-333538",
+   "name": "Enter FaVU – veřejná výstava studentských semestrálních prací",
+   "date_from": "2027-01-16",
+   "date_to": "2027-01-17",
+   "time": null,
+   "place": "Úvoz 33, Brno",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Výstavy a galerie",
+   "source_categories": "Výstava",
+   "url": "https://www.gotobrno.cz/akce/enter-favu-verejna-vystava-studentskych-semestralnich-praci-3/",
+   "source": "brno"
   },
   {
    "id": "hokej-2931055",
@@ -6566,6 +6538,20 @@
    "category": "Koncerty",
    "source_categories": "Festivaly, Hudba",
    "url": "https://www.gotobrno.cz/akce/nezhasneme-beneficni-vecer-pro-ukrajinu/",
+   "source": "brno"
+  },
+  {
+   "id": "brno-333507",
+   "name": "Together Sistas",
+   "date_from": "2027-02-25",
+   "date_to": "2027-02-25",
+   "time": null,
+   "place": "Bratislavská 249/68, 602 00 Brno-střed-Zábrdovice",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Divadlo",
+   "source_categories": "Divadlo",
+   "url": "https://www.gotobrno.cz/akce/together-sistas-3/",
    "source": "brno"
   },
   {
