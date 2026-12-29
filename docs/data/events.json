@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:27:07+01:00",
+ "generated_at": "2026-12-29T11:55:36+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:26:28+01:00",
-   "count": 270
+   "fetched_at": "2026-12-29T11:55:22+01:00",
+   "count": 266
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -18,7 +18,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:26:48+01:00",
+   "fetched_at": "2026-12-29T11:55:23+01:00",
    "count": 254
   },
   "fotbal": {
@@ -28,8 +28,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:26:50+01:00",
-   "count": 36
+   "fetched_at": "2026-12-29T11:55:25+01:00",
+   "count": 40
   },
   "nd": {
    "short_name": "Národní divadlo",
@@ -38,7 +38,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.narodni-divadlo.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:26:52+01:00",
+   "fetched_at": "2026-12-29T11:55:28+01:00",
    "count": 56
   },
   "cf": {
@@ -48,7 +48,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ceskafilharmonie.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:26:55+01:00",
+   "fetched_at": "2026-12-29T11:55:30+01:00",
    "count": 24
   },
   "o2": {
@@ -58,8 +58,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.o2arena.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:26:57+01:00",
-   "count": 15
+   "fetched_at": "2026-12-29T11:55:33+01:00",
+   "count": 14
   },
   "fk": {
    "short_name": "Forum Karlín",
@@ -68,8 +68,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.forumkarlin.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:26:59+01:00",
-   "count": 4
+   "fetched_at": "2026-12-29T11:55:34+01:00",
+   "count": 5
   },
   "ghmp": {
    "short_name": "GHMP",
@@ -78,7 +78,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ghmp.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:27:00+01:00",
+   "fetched_at": "2026-12-29T11:55:35+01:00",
    "count": 7
   },
   "pct": {
@@ -88,7 +88,7 @@
    "license": "fakta o akci, odkaz na zdroj",
    "license_url": "https://prague.eu/",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:27:07+01:00",
+   "fetched_at": "2026-12-29T11:55:36+01:00",
    "count": 23
   },
   "poradatele": {
@@ -98,7 +98,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-28T12:27:07+01:00",
+   "fetched_at": "2026-12-29T11:55:36+01:00",
    "count": 0
   }
  },
@@ -958,104 +958,6 @@
    "organizer_url": "https://prague.eu/"
   },
   {
-   "id": "brno-212174",
-   "name": "AutenTICké prohlídky: Brněnské betlémy",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": null,
-   "place": "",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Komentované prohlídky, Pro rodiny, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/autenticke-prohlidky-brnenske-betlemy/",
-   "source": "brno"
-  },
-  {
-   "id": "hokej-2928467",
-   "name": "Banes Motor Č. Budějovice – HC VERVA Litvínov (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "17:30",
-   "place": "",
-   "city": "České Budějovice",
-   "region": "jihocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928467",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928470",
-   "name": "Bílí Tygři Liberec – HC Oceláři Třinec (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "18:00",
-   "place": "",
-   "city": "Liberec",
-   "region": "liberecky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928470",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928465",
-   "name": "HC Kometa Brno – HC Dynamo Pardubice (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "18:00",
-   "place": "",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928465",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928468",
-   "name": "HC Sparta Praha – BYD Energie Karlovy Vary (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "18:00",
-   "place": "",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928468",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928469",
-   "name": "HC VÍTKOVICE RIDERA – BK Mladá Boleslav (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "17:30",
-   "place": "",
-   "city": "Ostrava",
-   "region": "moravskoslezsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928469",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2928471",
-   "name": "HC Škoda Plzeň – Mountfield HK (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "17:30",
-   "place": "",
-   "city": "Plzeň",
-   "region": "plzensky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928471",
-   "source": "hokej"
-  },
-  {
    "id": "pct-nadilka-u-zvirat-2026-12-28",
    "name": "Nadílka u zvířat",
    "date_from": "2026-12-28",
@@ -1070,110 +972,6 @@
    "source": "pct",
    "organizer": "Prague City Tourism",
    "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "brno-332216",
-   "name": "O Pejskovi a Kočičce",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": null,
-   "place": "Žerotínovo náměstí 6",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Pro rodiny",
-   "url": "https://www.gotobrno.cz/akce/o-pejskovi-a-kocicce-4/",
-   "source": "brno"
-  },
-  {
-   "id": "o2-oktagon-time-2026-2026-12-28",
-   "name": "OKTAGON TIME",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "16:00",
-   "place": "O2 universum",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport, O2 universum",
-   "url": "https://www.o2universum.cz/events/oktagon-time-2026/",
-   "source": "o2",
-   "organizer": "O2 universum",
-   "organizer_url": "https://www.o2universum.cz/"
-  },
-  {
-   "id": "nd-pani-bovaryova-cpvujqi1tky4t-ltx-ck6g-2026-12-28",
-   "name": "Paní Bovaryová (činohra)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "19:00",
-   "place": "Stavovské divadlo",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Činohra",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/pani-bovaryova-CpVuJqi1TKy4T_ltX-cK6g?t=2026-12-28-19-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "hokej-2928466",
-   "name": "Rytíři Kladno – HC Olomouc (hokej, Tipsport extraliga)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "18:00",
-   "place": "",
-   "city": "Kladno",
-   "region": "stredocesky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Tipsport extraliga",
-   "url": "https://www.hokej.cz/zapas/2928466",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-268626",
-   "name": "Sen čarovné noci",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": null,
-   "place": "Malinovského náměstí 1, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/sen-carovne-noci/",
-   "source": "brno"
-  },
-  {
-   "id": "nd-tajemstvi-146378963-2026-12-28",
-   "name": "Tajemství (opera)",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": "19:00",
-   "place": "Národní divadlo",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Opera, Pro rodiny",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/tajemstvi-146378963?t=2026-12-28-19-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "brno-268623",
-   "name": "Zářivá verbež – černá komedie",
-   "date_from": "2026-12-28",
-   "date_to": "2026-12-28",
-   "time": null,
-   "place": "Zelný trh 313/4, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/zariva-verbez/",
-   "source": "brno"
   },
   {
    "id": "hokej-2931018",
@@ -1276,6 +1074,22 @@
    "source": "o2",
    "organizer": "O2 arena",
    "organizer_url": "https://www.o2arena.cz/"
+  },
+  {
+   "id": "nd-pani-bovaryova-cpvujqi1tky4t-ltx-ck6g-2026-12-29",
+   "name": "Paní Bovaryová (činohra)",
+   "date_from": "2026-12-29",
+   "date_to": "2026-12-29",
+   "time": "19:00",
+   "place": "Stavovské divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Činohra",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/pani-bovaryova-CpVuJqi1TKy4T_ltX-cK6g?t=2026-12-29-19-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
    "id": "hokej-2931023",
@@ -2742,6 +2556,22 @@
    "source_categories": "Divadlo",
    "url": "https://www.gotobrno.cz/akce/sam-na-dva-sefy/",
    "source": "brno"
+  },
+  {
+   "id": "nd-tajemstvi-146378963-2027-01-09",
+   "name": "Tajemství (opera)",
+   "date_from": "2027-01-09",
+   "date_to": "2027-01-09",
+   "time": "18:00",
+   "place": "Národní divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Opera, Pro rodiny",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/tajemstvi-146378963?t=2027-01-09-18-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
    "id": "hokej-2931041",
@@ -8898,6 +8728,176 @@
    "source_categories": "Hudba",
    "url": "https://www.gotobrno.cz/akce/solstafir-enslaved-gaahls-wyrd/",
    "source": "brno"
+  },
+  {
+   "id": "fk-tata-bojs-2027-2027-02-27",
+   "name": "Tata Bojs",
+   "date_from": "2027-02-27",
+   "date_to": "2027-02-27",
+   "time": null,
+   "place": "Forum Karlín",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Koncerty",
+   "source_categories": "Koncerty, Forum Karlín",
+   "url": "https://www.forumkarlin.cz/udalost/tata-bojs-2027",
+   "source": "fk",
+   "organizer": "Forum Karlín",
+   "organizer_url": "https://www.forumkarlin.cz/"
+  },
+  {
+   "id": "fotbal-8505-acs-sig",
+   "name": "AC Sparta Praha – SK Sigma Olomouc (fotbal, Chance Liga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "14:30",
+   "place": "",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Sport",
+   "source_categories": "Sport, Fotbal, Chance Liga",
+   "url": "https://www.chanceliga.cz/zapas/8505-acs-sig",
+   "source": "fotbal"
+  },
+  {
+   "id": "hokej-2928603",
+   "name": "BK Mladá Boleslav – HC Oceláři Třinec (hokej, Tipsport extraliga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "16:00",
+   "place": "",
+   "city": "Mladá Boleslav",
+   "region": "stredocesky",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Tipsport extraliga",
+   "url": "https://www.hokej.cz/zapas/2928603",
+   "source": "hokej"
+  },
+  {
+   "id": "hokej-2928598",
+   "name": "BYD Energie Karlovy Vary – HC Olomouc (hokej, Tipsport extraliga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "16:00",
+   "place": "",
+   "city": "Karlovy Vary",
+   "region": "karlovarsky",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Tipsport extraliga",
+   "url": "https://www.hokej.cz/zapas/2928598",
+   "source": "hokej"
+  },
+  {
+   "id": "hokej-2928600",
+   "name": "Banes Motor Č. Budějovice – HC VÍTKOVICE RIDERA (hokej, Tipsport extraliga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "17:00",
+   "place": "",
+   "city": "České Budějovice",
+   "region": "jihocesky",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Tipsport extraliga",
+   "url": "https://www.hokej.cz/zapas/2928600",
+   "source": "hokej"
+  },
+  {
+   "id": "fotbal-8510-plz-sks",
+   "name": "FC Viktoria Plzeň – SK Slavia Praha (fotbal, Chance Liga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "18:30",
+   "place": "",
+   "city": "Plzeň",
+   "region": "plzensky",
+   "category": "Sport",
+   "source_categories": "Sport, Fotbal, Chance Liga",
+   "url": "https://www.chanceliga.cz/zapas/8510-plz-sks",
+   "source": "fotbal"
+  },
+  {
+   "id": "fotbal-8509-fcz-fkj",
+   "name": "FC Zlín – FK Jablonec (fotbal, Chance Liga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "16:30",
+   "place": "",
+   "city": "Zlín",
+   "region": "zlinsky",
+   "category": "Sport",
+   "source_categories": "Sport, Fotbal, Chance Liga",
+   "url": "https://www.chanceliga.cz/zapas/8509-fcz-fkj",
+   "source": "fotbal"
+  },
+  {
+   "id": "fotbal-8508-tep-hkr",
+   "name": "FK Teplice – FC Hradec Králové (fotbal, Chance Liga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "12:30",
+   "place": "",
+   "city": "Teplice",
+   "region": "ustecky",
+   "category": "Sport",
+   "source_categories": "Sport, Fotbal, Chance Liga",
+   "url": "https://www.chanceliga.cz/zapas/8508-tep-hkr",
+   "source": "fotbal"
+  },
+  {
+   "id": "hokej-2928601",
+   "name": "HC Dynamo Pardubice – Bílí Tygři Liberec (hokej, Tipsport extraliga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "17:00",
+   "place": "",
+   "city": "Pardubice",
+   "region": "pardubicky",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Tipsport extraliga",
+   "url": "https://www.hokej.cz/zapas/2928601",
+   "source": "hokej"
+  },
+  {
+   "id": "hokej-2928604",
+   "name": "HC Kometa Brno – Rytíři Kladno (hokej, Tipsport extraliga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "17:00",
+   "place": "",
+   "city": "Brno",
+   "region": "jihomoravsky",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Tipsport extraliga",
+   "url": "https://www.hokej.cz/zapas/2928604",
+   "source": "hokej"
+  },
+  {
+   "id": "hokej-2928599",
+   "name": "HC Sparta Praha – HC Škoda Plzeň (hokej, Tipsport extraliga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "16:00",
+   "place": "",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Tipsport extraliga",
+   "url": "https://www.hokej.cz/zapas/2928599",
+   "source": "hokej"
+  },
+  {
+   "id": "hokej-2928602",
+   "name": "Mountfield HK – HC VERVA Litvínov (hokej, Tipsport extraliga)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "16:00",
+   "place": "",
+   "city": "Hradec Králové",
+   "region": "kralovehradecky",
+   "category": "Sport",
+   "source_categories": "Sport, Hokej, Tipsport extraliga",
+   "url": "https://www.hokej.cz/zapas/2928602",
+   "source": "hokej"
   },
   {
    "id": "brno-318033",
