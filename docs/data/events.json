@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:55:36+01:00",
+ "generated_at": "2026-12-30T11:42:11+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:22+01:00",
-   "count": 266
+   "fetched_at": "2026-12-30T11:41:57+01:00",
+   "count": 264
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -18,8 +18,8 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:23+01:00",
-   "count": 254
+   "fetched_at": "2026-12-30T11:41:58+01:00",
+   "count": 247
   },
   "fotbal": {
    "short_name": "chanceliga.cz",
@@ -28,7 +28,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:25+01:00",
+   "fetched_at": "2026-12-30T11:42:00+01:00",
    "count": 40
   },
   "nd": {
@@ -38,8 +38,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.narodni-divadlo.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:28+01:00",
-   "count": 56
+   "fetched_at": "2026-12-30T11:42:02+01:00",
+   "count": 57
   },
   "cf": {
    "short_name": "Česká filharmonie",
@@ -48,7 +48,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ceskafilharmonie.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:30+01:00",
+   "fetched_at": "2026-12-30T11:42:05+01:00",
    "count": 24
   },
   "o2": {
@@ -58,7 +58,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.o2arena.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:33+01:00",
+   "fetched_at": "2026-12-30T11:42:07+01:00",
    "count": 14
   },
   "fk": {
@@ -68,7 +68,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.forumkarlin.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:34+01:00",
+   "fetched_at": "2026-12-30T11:42:08+01:00",
    "count": 5
   },
   "ghmp": {
@@ -78,7 +78,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ghmp.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:35+01:00",
+   "fetched_at": "2026-12-30T11:42:10+01:00",
    "count": 7
   },
   "pct": {
@@ -88,7 +88,7 @@
    "license": "fakta o akci, odkaz na zdroj",
    "license_url": "https://prague.eu/",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:36+01:00",
+   "fetched_at": "2026-12-30T11:42:11+01:00",
    "count": 23
   },
   "poradatele": {
@@ -98,7 +98,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-29T11:55:36+01:00",
+   "fetched_at": "2026-12-30T11:42:11+01:00",
    "count": 0
   }
  },
@@ -586,20 +586,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-330390",
-   "name": "GALERIE V: VÁNOCE UMĚNÍ EMOCE",
-   "date_from": "2026-11-23",
-   "date_to": "2026-12-29",
-   "time": null,
-   "place": "Náměstí Svobody 15, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Výstavy a galerie",
-   "source_categories": "Výstava",
-   "url": "https://www.gotobrno.cz/akce/galerie-v-vanoce-umeni-emoce/",
-   "source": "brno"
-  },
-  {
    "id": "pct-alena-kotzmannova-magnetic-trip-2026-11-24",
    "name": "Alena Kotzmannová — Magnetic Trip",
    "date_from": "2026-11-24",
@@ -974,182 +960,6 @@
    "organizer_url": "https://prague.eu/"
   },
   {
-   "id": "hokej-2931018",
-   "name": "HC Dukla Jihlava – VHK ROBE Vsetín (hokej, Maxa liga)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "16:45",
-   "place": "",
-   "city": "Jihlava",
-   "region": "vysocina",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2931018",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2931020",
-   "name": "HC Dynamo Pardubice B – HC Stadion Litoměřice (hokej, Maxa liga)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "18:00",
-   "place": "",
-   "city": "",
-   "region": "pardubicky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2931020",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2931022",
-   "name": "HC Frýdek-Místek – HC ZUBR Přerov (hokej, Maxa liga)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "17:00",
-   "place": "",
-   "city": "Frýdek-Místek",
-   "region": "moravskoslezsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2931022",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2931017",
-   "name": "HC Slavia Praha – HC Baník Sokolov (hokej, Maxa liga)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "18:00",
-   "place": "",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2931017",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2931021",
-   "name": "Horácká Slavia Třebíč – AZ Havířov (hokej, Maxa liga)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "17:30",
-   "place": "",
-   "city": "Třebíč",
-   "region": "vysocina",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2931021",
-   "source": "hokej"
-  },
-  {
-   "id": "nd-louskacek-vanocni-pribeh-ve-statni-opere-dbldtbgyrwol2ogopub-2026-12-29",
-   "name": "Louskáček - Vánoční příběh ve Státní opeře (balet)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "15:00",
-   "place": "Státní opera",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Balet, Pro rodiny",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/louskacek-vanocni-pribeh-ve-statni-opere-dBLdTbgYRwOl2oGOPuBJOQ?t=2026-12-29-15-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "o2-oktagon-100-2026-12-29",
-   "name": "OKTAGON 100",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "18:00",
-   "place": "O2 arena",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport, O2 arena",
-   "url": "https://www.o2arena.cz/events/oktagon-100/",
-   "source": "o2",
-   "organizer": "O2 arena",
-   "organizer_url": "https://www.o2arena.cz/"
-  },
-  {
-   "id": "nd-pani-bovaryova-cpvujqi1tky4t-ltx-ck6g-2026-12-29",
-   "name": "Paní Bovaryová (činohra)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "19:00",
-   "place": "Stavovské divadlo",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Činohra",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/pani-bovaryova-CpVuJqi1TKy4T_ltX-cK6g?t=2026-12-29-19-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "hokej-2931023",
-   "name": "Piráti Chomutov – HC Tábor (hokej, Maxa liga)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "17:30",
-   "place": "",
-   "city": "Chomutov",
-   "region": "ustecky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2931023",
-   "source": "hokej"
-  },
-  {
-   "id": "hokej-2931019",
-   "name": "RI OKNA Berani Zlín – SC Retia Kolín (hokej, Maxa liga)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "16:00",
-   "place": "",
-   "city": "Zlín",
-   "region": "zlinsky",
-   "category": "Sport",
-   "source_categories": "Sport, Hokej, Maxa liga",
-   "url": "https://www.hokej.cz/zapas/2931019",
-   "source": "hokej"
-  },
-  {
-   "id": "brno-268611",
-   "name": "changes",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": null,
-   "place": "Zelný trh 313/4, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/changes/",
-   "source": "brno"
-  },
-  {
-   "id": "nd-cert-a-kaca-1520135-2026-12-29",
-   "name": "Čert a Káča (opera)",
-   "date_from": "2026-12-29",
-   "date_to": "2026-12-29",
-   "time": "14:00",
-   "place": "Národní divadlo",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Opera, Pro rodiny",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/cert-a-kaca-1520135?t=2026-12-29-14-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
    "id": "hokej-2928476",
    "name": "BK Mladá Boleslav – HC Škoda Plzeň (hokej, Tipsport extraliga)",
    "date_from": "2026-12-30",
@@ -1289,6 +1099,22 @@
    "category": "Divadlo",
    "source_categories": "Divadlo, Opera, Pro rodiny",
    "url": "https://www.narodni-divadlo.cz/cs/predstaveni/die-zauberflote-kouzelna-fletna-1520139?t=2026-12-30-19-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
+  },
+  {
+   "id": "nd-louskacek-vanocni-pribeh-ve-statni-opere-dbldtbgyrwol2ogopub-2026-12-30",
+   "name": "Louskáček - Vánoční příběh ve Státní opeře (balet)",
+   "date_from": "2026-12-30",
+   "date_to": "2026-12-30",
+   "time": "15:00",
+   "place": "Státní opera",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Balet, Pro rodiny",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/louskacek-vanocni-pribeh-ve-statni-opere-dBLdTbgYRwOl2oGOPuBJOQ?t=2026-12-30-15-00",
    "source": "nd",
    "organizer": "Národní divadlo",
    "organizer_url": "https://www.narodni-divadlo.cz/"
@@ -2788,6 +2614,22 @@
    "organizer_url": "https://www.ceskafilharmonie.cz/"
   },
   {
+   "id": "nd-cert-a-kaca-1520135-2027-01-10",
+   "name": "Čert a Káča (opera)",
+   "date_from": "2027-01-10",
+   "date_to": "2027-01-10",
+   "time": "17:00",
+   "place": "Národní divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Opera, Pro rodiny",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/cert-a-kaca-1520135?t=2027-01-10-17-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
+  },
+  {
    "id": "fk-adela-2027-01-11",
    "name": "ADÉLA",
    "date_from": "2027-01-11",
@@ -3904,6 +3746,22 @@
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928386",
    "source": "hokej"
+  },
+  {
+   "id": "nd-pani-bovaryova-cpvujqi1tky4t-ltx-ck6g-2027-01-18",
+   "name": "Paní Bovaryová (činohra)",
+   "date_from": "2027-01-18",
+   "date_to": "2027-01-18",
+   "time": "19:00",
+   "place": "Stavovské divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Činohra",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/pani-bovaryova-CpVuJqi1TKy4T_ltX-cK6g?t=2027-01-18-19-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
    "id": "brno-332322",
@@ -8898,6 +8756,38 @@
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928602",
    "source": "hokej"
+  },
+  {
+   "id": "nd-perpetuum-havel-umymnrwnrvc2a-kyhqkewq-2027-02-28",
+   "name": "Perpetuum Havel (laterna magika)",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "17:00",
+   "place": "Palác Akropolis",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Laterna magika, Premiérový titul",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/perpetuum-havel-UmymnrWnRvC2a_KyhqKeWQ?t=2027-02-28-17-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
+  },
+  {
+   "id": "o2-zensation-chinese-national-circus-2027-02-28",
+   "name": "ZENsation – Chinese National Circus",
+   "date_from": "2027-02-28",
+   "date_to": "2027-02-28",
+   "time": "19:00",
+   "place": "O2 universum",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Koncerty",
+   "source_categories": "Koncerty, O2 universum",
+   "url": "https://www.o2universum.cz/events/zensation-chinese-national-circus/",
+   "source": "o2",
+   "organizer": "O2 universum",
+   "organizer_url": "https://www.o2universum.cz/"
   },
   {
    "id": "brno-318033",
