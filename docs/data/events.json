@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:12:08+01:00",
+ "generated_at": "2026-12-31T09:41:47+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,7 +8,7 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:11:50+01:00",
+   "fetched_at": "2026-12-31T09:41:02+01:00",
    "count": 258
   },
   "hokej": {
@@ -18,7 +18,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:11:52+01:00",
+   "fetched_at": "2026-12-31T09:41:04+01:00",
    "count": 247
   },
   "fotbal": {
@@ -28,7 +28,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:11:54+01:00",
+   "fetched_at": "2026-12-31T09:41:05+01:00",
    "count": 40
   },
   "nd": {
@@ -38,7 +38,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.narodni-divadlo.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:11:56+01:00",
+   "fetched_at": "2026-12-31T09:41:08+01:00",
    "count": 57
   },
   "cf": {
@@ -48,7 +48,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ceskafilharmonie.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:12:00+01:00",
+   "fetched_at": "2026-12-31T09:41:11+01:00",
    "count": 25
   },
   "o2": {
@@ -58,7 +58,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.o2arena.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:12:04+01:00",
+   "fetched_at": "2026-12-31T09:41:13+01:00",
    "count": 14
   },
   "fk": {
@@ -68,7 +68,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.forumkarlin.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:12:06+01:00",
+   "fetched_at": "2026-12-31T09:41:15+01:00",
    "count": 5
   },
   "ghmp": {
@@ -78,7 +78,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ghmp.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:12:07+01:00",
+   "fetched_at": "2026-12-31T09:41:16+01:00",
    "count": 7
   },
   "pct": {
@@ -87,8 +87,9 @@
    "url": "https://prague.eu/cs/akce-kategorie/akce/",
    "license": "fakta o akci, odkaz na zdroj",
    "license_url": "https://prague.eu/",
-   "status": "ok",
+   "status": "stale",
    "fetched_at": "2026-12-31T09:12:08+01:00",
+   "error": "HTTP Error 504: Gateway Timeout",
    "count": 23
   },
   "poradatele": {
@@ -98,7 +99,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:12:08+01:00",
+   "fetched_at": "2026-12-31T09:41:47+01:00",
    "count": 0
   }
  },
