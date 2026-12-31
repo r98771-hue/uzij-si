@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:41:47+01:00",
+ "generated_at": "2026-12-31T11:51:07+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,7 +8,7 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:02+01:00",
+   "fetched_at": "2026-12-31T11:50:51+01:00",
    "count": 258
   },
   "hokej": {
@@ -18,7 +18,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:04+01:00",
+   "fetched_at": "2026-12-31T11:50:53+01:00",
    "count": 247
   },
   "fotbal": {
@@ -28,7 +28,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:05+01:00",
+   "fetched_at": "2026-12-31T11:50:54+01:00",
    "count": 40
   },
   "nd": {
@@ -38,7 +38,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.narodni-divadlo.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:08+01:00",
+   "fetched_at": "2026-12-31T11:50:57+01:00",
    "count": 57
   },
   "cf": {
@@ -48,7 +48,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ceskafilharmonie.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:11+01:00",
+   "fetched_at": "2026-12-31T11:51:01+01:00",
    "count": 25
   },
   "o2": {
@@ -58,7 +58,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.o2arena.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:13+01:00",
+   "fetched_at": "2026-12-31T11:51:02+01:00",
    "count": 14
   },
   "fk": {
@@ -68,7 +68,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.forumkarlin.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:15+01:00",
+   "fetched_at": "2026-12-31T11:51:04+01:00",
    "count": 5
   },
   "ghmp": {
@@ -78,7 +78,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ghmp.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:16+01:00",
+   "fetched_at": "2026-12-31T11:51:06+01:00",
    "count": 7
   },
   "pct": {
@@ -87,9 +87,8 @@
    "url": "https://prague.eu/cs/akce-kategorie/akce/",
    "license": "fakta o akci, odkaz na zdroj",
    "license_url": "https://prague.eu/",
-   "status": "stale",
-   "fetched_at": "2026-12-31T09:12:08+01:00",
-   "error": "HTTP Error 504: Gateway Timeout",
+   "status": "ok",
+   "fetched_at": "2026-12-31T11:51:07+01:00",
    "count": 23
   },
   "poradatele": {
@@ -99,7 +98,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-31T09:41:47+01:00",
+   "fetched_at": "2026-12-31T11:51:07+01:00",
    "count": 0
   }
  },
@@ -193,6 +192,22 @@
    "source": "ghmp",
    "organizer": "Galerie hlavního města Prahy",
    "organizer_url": "https://www.ghmp.cz/"
+  },
+  {
+   "id": "pct-farmarske-trhy-naplavka-2026-07-04",
+   "name": "Farmářské trhy Náplavka",
+   "date_from": "2026-07-04",
+   "date_to": "2027-01-30",
+   "time": null,
+   "place": "Farmářské tržiště Náplavka",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Ostatní",
+   "source_categories": "Ostatní, Trhy, Pro rodiny",
+   "url": "https://prague.eu/cs/akce/farmarske-trhy-naplavka/",
+   "source": "pct",
+   "organizer": "Prague City Tourism",
+   "organizer_url": "https://prague.eu/"
   },
   {
    "id": "brno-314529",
@@ -630,22 +645,6 @@
    "category": "Ostatní",
    "source_categories": "Ostatní, Oslavy a tradice, Pro rodiny",
    "url": "https://prague.eu/cs/akce/vanocni-putovani-prazskym-hradem/",
-   "source": "pct",
-   "organizer": "Prague City Tourism",
-   "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "pct-vanocni-trhy-staromestske-namesti-2026-11-28",
-   "name": "Vánoční trhy Staroměstské náměstí",
-   "date_from": "2026-11-28",
-   "date_to": "2027-01-06",
-   "time": null,
-   "place": "Staroměstské náměstí",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Ostatní",
-   "source_categories": "Ostatní, Trhy, Pro rodiny",
-   "url": "https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti/",
    "source": "pct",
    "organizer": "Prague City Tourism",
    "organizer_url": "https://prague.eu/"
