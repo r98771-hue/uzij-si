@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:51:07+01:00",
+ "generated_at": "2027-01-01T12:00:40+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:50:51+01:00",
-   "count": 258
+   "fetched_at": "2027-01-01T12:00:19+01:00",
+   "count": 248
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -18,7 +18,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:50:53+01:00",
+   "fetched_at": "2027-01-01T12:00:21+01:00",
    "count": 247
   },
   "fotbal": {
@@ -28,7 +28,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:50:54+01:00",
+   "fetched_at": "2027-01-01T12:00:26+01:00",
    "count": 40
   },
   "nd": {
@@ -38,7 +38,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.narodni-divadlo.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:50:57+01:00",
+   "fetched_at": "2027-01-01T12:00:30+01:00",
    "count": 57
   },
   "cf": {
@@ -48,7 +48,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ceskafilharmonie.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:51:01+01:00",
+   "fetched_at": "2027-01-01T12:00:33+01:00",
    "count": 25
   },
   "o2": {
@@ -58,8 +58,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.o2arena.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:51:02+01:00",
-   "count": 14
+   "fetched_at": "2027-01-01T12:00:35+01:00",
+   "count": 13
   },
   "fk": {
    "short_name": "Forum Karlín",
@@ -68,7 +68,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.forumkarlin.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:51:04+01:00",
+   "fetched_at": "2027-01-01T12:00:37+01:00",
    "count": 5
   },
   "ghmp": {
@@ -78,8 +78,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ghmp.cz/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:51:06+01:00",
-   "count": 7
+   "fetched_at": "2027-01-01T12:00:38+01:00",
+   "count": 5
   },
   "pct": {
    "short_name": "Prague City Tourism",
@@ -88,8 +88,8 @@
    "license": "fakta o akci, odkaz na zdroj",
    "license_url": "https://prague.eu/",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:51:07+01:00",
-   "count": 23
+   "fetched_at": "2027-01-01T12:00:39+01:00",
+   "count": 21
   },
   "poradatele": {
    "short_name": "web pořadatele",
@@ -98,7 +98,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2026-12-31T11:51:07+01:00",
+   "fetched_at": "2027-01-01T12:00:39+01:00",
    "count": 0
   }
  },
@@ -116,22 +116,6 @@
    "source_categories": "Pro rodiny, Výstava",
    "url": "https://www.gotobrno.cz/akce/leonardovy-stroje-2/",
    "source": "brno"
-  },
-  {
-   "id": "ghmp-bilkova-vila-2022-06-01",
-   "name": "Bílkova vila – dlouhodobá expozice",
-   "date_from": "2022-06-01",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "GHMP Bílkova vila",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Výstavy a galerie",
-   "source_categories": "Výstavy a galerie, GHMP",
-   "url": "https://www.ghmp.cz/vystavy/bilkova-vila/",
-   "source": "ghmp",
-   "organizer": "Galerie hlavního města Prahy",
-   "organizer_url": "https://www.ghmp.cz/"
   },
   {
    "id": "ghmp-frantisek-bilek-cesta-k-predsini-chramove-2024-07-02",
@@ -178,22 +162,6 @@
    "source": "brno"
   },
   {
-   "id": "ghmp-labyrint-2026-2026-07-01",
-   "name": "Labyrint 2026 – Umělecká díla současných tvůrců v zahradách Zámku Troja",
-   "date_from": "2026-07-01",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "GHMP Zámek Troja",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Výstavy a galerie",
-   "source_categories": "Výstavy a galerie, GHMP",
-   "url": "https://www.ghmp.cz/vystavy/labyrint-2026/",
-   "source": "ghmp",
-   "organizer": "Galerie hlavního města Prahy",
-   "organizer_url": "https://www.ghmp.cz/"
-  },
-  {
    "id": "pct-farmarske-trhy-naplavka-2026-07-04",
    "name": "Farmářské trhy Náplavka",
    "date_from": "2026-07-04",
@@ -208,20 +176,6 @@
    "source": "pct",
    "organizer": "Prague City Tourism",
    "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "brno-314529",
-   "name": "Otevření nové expozice v Kasematech!",
-   "date_from": "2026-08-16",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Špilberk 1, 602 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Výstavy a galerie",
-   "source_categories": "Výstava",
-   "url": "https://www.gotobrno.cz/akce/otevreni-nove-expozice-v-kasematech/",
-   "source": "brno"
   },
   {
    "id": "pct-andros-2026-09-04",
@@ -296,20 +250,6 @@
    "source": "ghmp",
    "organizer": "Galerie hlavního města Prahy",
    "organizer_url": "https://www.ghmp.cz/"
-  },
-  {
-   "id": "brno-330536",
-   "name": "Wanko: “vždycky jsme byli Brňáci”",
-   "date_from": "2026-10-01",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Drobného 299/26, Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Výstavy a galerie",
-   "source_categories": "Výstava",
-   "url": "https://www.gotobrno.cz/akce/wanko-vzdycky-jsme-byli-brnaci/",
-   "source": "brno"
   },
   {
    "id": "pct-argus-medusa-o-nadeji-v-tezkych-casech-2026-10-02",
@@ -388,20 +328,6 @@
    "source": "brno"
   },
   {
-   "id": "brno-326575",
-   "name": "Výstava Umění, které pomáhá",
-   "date_from": "2026-10-08",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Drobného 22, 602 00 Brno-sever-Černá Pole, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Výstavy a galerie",
-   "source_categories": "Výstava",
-   "url": "https://www.gotobrno.cz/akce/vystava-umeni-ktere-pomaha/",
-   "source": "brno"
-  },
-  {
    "id": "brno-324305",
    "name": "Hudební večery",
    "date_from": "2026-10-13",
@@ -444,20 +370,6 @@
    "source": "pct",
    "organizer": "Prague City Tourism",
    "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "brno-324512",
-   "name": "Havlova architektura",
-   "date_from": "2026-10-16",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Hroznová 82/14, 603 00 Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Výstavy a galerie",
-   "source_categories": "Výstava",
-   "url": "https://www.gotobrno.cz/akce/havlova-architektura-2/",
-   "source": "brno"
   },
   {
    "id": "brno-323606",
@@ -529,34 +441,6 @@
    "category": "Výstavy a galerie",
    "source_categories": "Noční život, Vánoce, Výstava",
    "url": "https://www.gotobrno.cz/akce/svetelny-park-na-spilberku-2026/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331374",
-   "name": "Vánoce Brno",
-   "date_from": "2026-11-13",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Zelný trh, Moravské náměstí, Kapucínské náměstí",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Festivaly, Gastronomické, Pro rodiny, TOP akce, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanoce-brno/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-331385",
-   "name": "Vánoce na Náplavce",
-   "date_from": "2026-11-13",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Gastronomické, Pro rodiny, TOP akce, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/vanoce-na-naplavce/",
    "source": "brno"
   },
   {
@@ -645,6 +529,38 @@
    "category": "Ostatní",
    "source_categories": "Ostatní, Oslavy a tradice, Pro rodiny",
    "url": "https://prague.eu/cs/akce/vanocni-putovani-prazskym-hradem/",
+   "source": "pct",
+   "organizer": "Prague City Tourism",
+   "organizer_url": "https://prague.eu/"
+  },
+  {
+   "id": "pct-vanocni-trhy-staromestske-namesti-2026-11-28",
+   "name": "Vánoční trhy Staroměstské náměstí",
+   "date_from": "2026-11-28",
+   "date_to": "2027-01-06",
+   "time": null,
+   "place": "Staroměstské náměstí",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Ostatní",
+   "source_categories": "Ostatní, Trhy, Pro rodiny",
+   "url": "https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti/",
+   "source": "pct",
+   "organizer": "Prague City Tourism",
+   "organizer_url": "https://prague.eu/"
+  },
+  {
+   "id": "pct-vanocni-trhy-vaclavske-namesti-2026-11-28",
+   "name": "Vánoční trhy Václavské náměstí",
+   "date_from": "2026-11-28",
+   "date_to": "2027-01-06",
+   "time": null,
+   "place": "Václavské náměstí",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Ostatní",
+   "source_categories": "Ostatní, Trhy, Pro rodiny",
+   "url": "https://prague.eu/cs/akce/vanocni-trhy-vaclavske-namesti/",
    "source": "pct",
    "organizer": "Prague City Tourism",
    "organizer_url": "https://prague.eu/"
@@ -868,98 +784,6 @@
    "source": "brno"
   },
   {
-   "id": "pct-tyden-sportu-zdarma-2026-12-25",
-   "name": "Týden sportu zdarma",
-   "date_from": "2026-12-25",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Praha — různá místa",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport",
-   "url": "https://prague.eu/cs/akce/tyden-sportu-zdarma/",
-   "source": "pct",
-   "organizer": "Prague City Tourism",
-   "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "nd-la-boheme-1520142-2026-12-31",
-   "name": "Bohéma (La bohème) (opera)",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": "17:00",
-   "place": "Státní opera",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Opera",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/la-boheme-1520142?t=2026-12-31-17-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "pct-duhovy-silvestr-disco-royale-2026-12-31",
-   "name": "Duhový Silvestr: Disco Royale",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": "20:00",
-   "place": "Empire Hall Slovanský dům",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Ostatní",
-   "source_categories": "Ostatní, Festivaly a oslavy, Festivaly",
-   "url": "https://prague.eu/cs/akce/duhovy-silvestr-disco-royale/",
-   "source": "pct",
-   "organizer": "Prague City Tourism",
-   "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "nd-lazebnik-sevillsky-14301229-2026-12-31",
-   "name": "Lazebník sevillský (Il barbiere di Siviglia) (opera)",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": "17:00",
-   "place": "Národní divadlo",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Opera",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/lazebnik-sevillsky-14301229?t=2026-12-31-17-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "brno-317071",
-   "name": "SILVESTR 2026 | NYE 2026",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Štefánikova 95/24, Veveří, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Noční život",
-   "url": "https://www.gotobrno.cz/akce/silvestr-2026-nye-2026/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-332657",
-   "name": "Silvestr 2026 | Večer plný bublinek",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Lidická 1861/12, 602 00 Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Gastronomické, Hudba, Noční život",
-   "url": "https://www.gotobrno.cz/akce/silvestr-2026-vecer-plny-bublinek/",
-   "source": "brno"
-  },
-  {
    "id": "pct-silvestr-na-staromestskem-namesti-2026-12-31",
    "name": "Silvestr na Staroměstském náměstí",
    "date_from": "2026-12-31",
@@ -988,114 +812,6 @@
    "source_categories": "Gastronomické, Hudba, Noční život",
    "url": "https://www.gotobrno.cz/akce/silvestr-ve-flanku/",
    "source": "brno"
-  },
-  {
-   "id": "pct-silvestrovska-setkani-u-zvirat-2026-12-31",
-   "name": "Silvestrovská setkání u zvířat",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Zoologická zahrada hl. m. Prahy",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Ostatní",
-   "source_categories": "Ostatní, Oslavy a tradice, Pro rodiny",
-   "url": "https://prague.eu/cs/akce/silvestrovska-setkani-u-zvirat/",
-   "source": "pct",
-   "organizer": "Prague City Tourism",
-   "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "brno-330366",
-   "name": "Silvestrovské Na stojáka – Original stand up comedy show",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Poštovská 450/6, Brno-město, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Ostatní",
-   "source_categories": "Noční život",
-   "url": "https://www.gotobrno.cz/akce/silvestrovske-na-stojaka-original-stand-up-comedy-show-2/",
-   "source": "brno"
-  },
-  {
-   "id": "pct-silvestrovske-derby-2026-12-31",
-   "name": "Silvestrovské derby",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": "11:00",
-   "place": "UMT",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Sport",
-   "source_categories": "Sport",
-   "url": "https://prague.eu/cs/akce/silvestrovske-derby/",
-   "source": "pct",
-   "organizer": "Prague City Tourism",
-   "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "brno-188073",
-   "name": "Sluha dvou pánů",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": null,
-   "place": "Malinovského náměstí 1, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Divadlo",
-   "source_categories": "Divadlo",
-   "url": "https://www.gotobrno.cz/akce/sluha-dvou-panu/",
-   "source": "brno"
-  },
-  {
-   "id": "nd-vecertrikralovy-izt6wgqet66ur21988eedq-2026-12-31",
-   "name": "Večer tříkrálový (činohra)",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": "17:00",
-   "place": "Stavovské divadlo",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Činohra",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/vecertrikralovy-IzT6WGqET66Ur21988EEDQ?t=2026-12-31-17-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "cf-ceska-filharmonie-silvestrovske-a-novorocni-koncerty-2026-12-31",
-   "name": "Česká filharmonie • Silvestrovské a novoroční koncerty",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": "15:00",
-   "place": "Rudolfinum",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Koncerty",
-   "source_categories": "Koncerty, Česká filharmonie, Mimořádný koncert",
-   "url": "https://www.ceskafilharmonie.cz/event/35551-ceska-filharmonie-silvestrovske-a-novorocni-koncerty/",
-   "source": "cf",
-   "organizer": "Česká filharmonie",
-   "organizer_url": "https://www.ceskafilharmonie.cz/"
-  },
-  {
-   "id": "o2-stepan-kozub-bez-debat-silvestrovsky-special-2026-12-31",
-   "name": "Štěpán Kozub: BEZ DEBAT – Silvestrovský speciál",
-   "date_from": "2026-12-31",
-   "date_to": "2026-12-31",
-   "time": "14:00",
-   "place": "O2 arena",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Ostatní",
-   "source_categories": "Ostatní, O2 arena",
-   "url": "https://www.o2arena.cz/events/stepan-kozub-bez-debat-silvestrovsky-special/",
-   "source": "o2",
-   "organizer": "O2 arena",
-   "organizer_url": "https://www.o2arena.cz/"
   },
   {
    "id": "nd-baron-prasil-ht7rjvnjr-kaef8odf7nkq-2027-01-01",
@@ -1174,6 +890,22 @@
    "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
+   "id": "cf-ceska-filharmonie-silvestrovske-a-novorocni-koncerty-2027-01-01",
+   "name": "Česká filharmonie • Silvestrovské a novoroční koncerty",
+   "date_from": "2027-01-01",
+   "date_to": "2027-01-01",
+   "time": "20:00",
+   "place": "Rudolfinum",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Koncerty",
+   "source_categories": "Koncerty, Česká filharmonie, Mimořádný koncert, Živě 1. ledna 2027",
+   "url": "https://www.ceskafilharmonie.cz/event/35551-ceska-filharmonie-silvestrovske-a-novorocni-koncerty/",
+   "source": "cf",
+   "organizer": "Česká filharmonie",
+   "organizer_url": "https://www.ceskafilharmonie.cz/"
+  },
+  {
    "id": "nd-kraska-a-zvire-3266427-2027-01-02",
    "name": "Kráska a zvíře (činohra)",
    "date_from": "2027-01-02",
@@ -1218,6 +950,22 @@
    "source_categories": "Sport, Hokej, Maxa liga",
    "url": "https://www.hokej.cz/zapas/2931024",
    "source": "hokej"
+  },
+  {
+   "id": "nd-la-boheme-1520142-2027-01-03",
+   "name": "Bohéma (La bohème) (opera)",
+   "date_from": "2027-01-03",
+   "date_to": "2027-01-03",
+   "time": "19:00",
+   "place": "Státní opera",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Opera",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/la-boheme-1520142?t=2027-01-03-19-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
    "id": "hokej-2928484",
@@ -2830,6 +2578,22 @@
    "source_categories": "Hudba",
    "url": "https://www.gotobrno.cz/akce/sopran-a-kytara-vladislav-blaha-a-viera-gulazsi-manaskova-novorocni-koncert/",
    "source": "brno"
+  },
+  {
+   "id": "nd-vecertrikralovy-izt6wgqet66ur21988eedq-2027-01-14",
+   "name": "Večer tříkrálový (činohra)",
+   "date_from": "2027-01-14",
+   "date_to": "2027-01-14",
+   "time": "19:00",
+   "place": "Stavovské divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Činohra",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/vecertrikralovy-IzT6WGqET66Ur21988EEDQ?t=2027-01-14-19-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
    "id": "brno-317722",
@@ -6659,6 +6423,22 @@
    "category": "Divadlo",
    "source_categories": "Divadlo, Balet",
    "url": "https://www.narodni-divadlo.cz/cs/predstaveni/kafka-proces-balet-1520301?t=2027-02-11-19-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
+  },
+  {
+   "id": "nd-lazebnik-sevillsky-14301229-2027-02-11",
+   "name": "Lazebník sevillský (Il barbiere di Siviglia) (opera)",
+   "date_from": "2027-02-11",
+   "date_to": "2027-02-11",
+   "time": "19:00",
+   "place": "Národní divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Opera",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/lazebnik-sevillsky-14301229?t=2027-02-11-19-00",
    "source": "nd",
    "organizer": "Národní divadlo",
    "organizer_url": "https://www.narodni-divadlo.cz/"
