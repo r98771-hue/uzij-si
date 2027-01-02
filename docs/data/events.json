@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:00:40+01:00",
+ "generated_at": "2027-01-02T11:19:39+01:00",
  "sources": {
   "brno": {
    "short_name": "Statutární město Brno",
@@ -8,8 +8,8 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.cs",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:19+01:00",
-   "count": 248
+   "fetched_at": "2027-01-02T11:19:23+01:00",
+   "count": 245
   },
   "hokej": {
    "short_name": "hokej.cz",
@@ -18,7 +18,7 @@
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.hokej.cz/",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:21+01:00",
+   "fetched_at": "2027-01-02T11:19:26+01:00",
    "count": 247
   },
   "fotbal": {
@@ -27,8 +27,9 @@
    "url": "https://www.chanceliga.cz/rozpis-zapasu",
    "license": "veřejný rozpis, odkaz na zdroj",
    "license_url": "https://www.chanceliga.cz/",
-   "status": "ok",
+   "status": "stale",
    "fetched_at": "2027-01-01T12:00:26+01:00",
+   "error": "HTTP Error 403: Forbidden",
    "count": 40
   },
   "nd": {
@@ -38,7 +39,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.narodni-divadlo.cz/",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:30+01:00",
+   "fetched_at": "2027-01-02T11:19:29+01:00",
    "count": 57
   },
   "cf": {
@@ -48,8 +49,8 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ceskafilharmonie.cz/",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:33+01:00",
-   "count": 25
+   "fetched_at": "2027-01-02T11:19:33+01:00",
+   "count": 24
   },
   "o2": {
    "short_name": "O2 arena",
@@ -58,7 +59,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.o2arena.cz/",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:35+01:00",
+   "fetched_at": "2027-01-02T11:19:35+01:00",
    "count": 13
   },
   "fk": {
@@ -68,7 +69,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.forumkarlin.cz/",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:37+01:00",
+   "fetched_at": "2027-01-02T11:19:37+01:00",
    "count": 5
   },
   "ghmp": {
@@ -78,7 +79,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://www.ghmp.cz/",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:38+01:00",
+   "fetched_at": "2027-01-02T11:19:38+01:00",
    "count": 5
   },
   "pct": {
@@ -88,7 +89,7 @@
    "license": "fakta o akci, odkaz na zdroj",
    "license_url": "https://prague.eu/",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:39+01:00",
+   "fetched_at": "2027-01-02T11:19:39+01:00",
    "count": 21
   },
   "poradatele": {
@@ -98,7 +99,7 @@
    "license": "fakta o akci, odkaz na pořadatele",
    "license_url": "https://github.com/r98771-hue/uzij-si/tree/main/scripts/curated",
    "status": "ok",
-   "fetched_at": "2027-01-01T12:00:39+01:00",
+   "fetched_at": "2027-01-02T11:19:39+01:00",
    "count": 0
   }
  },
@@ -784,126 +785,20 @@
    "source": "brno"
   },
   {
-   "id": "pct-silvestr-na-staromestskem-namesti-2026-12-31",
-   "name": "Silvestr na Staroměstském náměstí",
-   "date_from": "2026-12-31",
-   "date_to": "2027-01-01",
-   "time": null,
-   "place": "Staroměstské náměstí",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Ostatní",
-   "source_categories": "Ostatní, Oslavy a tradice, Pro rodiny",
-   "url": "https://prague.eu/cs/akce/silvestr-na-staromestskem-namesti/",
-   "source": "pct",
-   "organizer": "Prague City Tourism",
-   "organizer_url": "https://prague.eu/"
-  },
-  {
-   "id": "brno-333110",
-   "name": "Silvestr ve Flanku",
-   "date_from": "2026-12-31",
-   "date_to": "2027-01-01",
-   "time": null,
-   "place": "Botanická 72 602 00 Brno",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Gastronomické, Hudba, Noční život",
-   "url": "https://www.gotobrno.cz/akce/silvestr-ve-flanku/",
-   "source": "brno"
-  },
-  {
-   "id": "nd-baron-prasil-ht7rjvnjr-kaef8odf7nkq-2027-01-01",
+   "id": "nd-baron-prasil-ht7rjvnjr-kaef8odf7nkq-2027-01-02",
    "name": "Baron Prášil (laterna magika)",
-   "date_from": "2027-01-01",
-   "date_to": "2027-01-01",
-   "time": "17:00",
+   "date_from": "2027-01-02",
+   "date_to": "2027-01-02",
+   "time": "14:00",
    "place": "Stavovské divadlo",
    "city": "Praha",
    "region": "praha",
    "category": "Divadlo",
    "source_categories": "Divadlo, Laterna magika",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/baron-prasil-HT7RjvNjR_KaEf8ODf7nKQ?t=2027-01-01-17-00",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/baron-prasil-HT7RjvNjR_KaEf8ODf7nKQ?t=2027-01-02-14-00",
    "source": "nd",
    "organizer": "Národní divadlo",
    "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "nd-jenicek-a-marenka-1873824-2027-01-01",
-   "name": "Jeníček a Mařenka (opera)",
-   "date_from": "2027-01-01",
-   "date_to": "2027-01-01",
-   "time": "17:00",
-   "place": "Státní opera",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Opera, Pro rodiny",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/jenicek-a-marenka-1873824?t=2027-01-01-17-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "brno-317628",
-   "name": "Novoroční koncert",
-   "date_from": "2027-01-01",
-   "date_to": "2027-01-01",
-   "time": null,
-   "place": "Rooseveltova 31/7, Brno-město, Brno, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba",
-   "url": "https://www.gotobrno.cz/akce/novorocni-koncert-2/",
-   "source": "brno"
-  },
-  {
-   "id": "brno-314284",
-   "name": "Novoroční koncert & Andrea Kalivodová",
-   "date_from": "2027-01-01",
-   "date_to": "2027-01-01",
-   "time": null,
-   "place": "Komenského nám. 534/8, 602 00 Brno-Brno-střed, Česko",
-   "city": "Brno",
-   "region": "jihomoravsky",
-   "category": "Koncerty",
-   "source_categories": "Hudba, Vánoce",
-   "url": "https://www.gotobrno.cz/akce/novorocni-koncert-andrea-kalivodova/",
-   "source": "brno"
-  },
-  {
-   "id": "nd-prodana-nevesta-3266368-2027-01-01",
-   "name": "Prodaná nevěsta (opera)",
-   "date_from": "2027-01-01",
-   "date_to": "2027-01-01",
-   "time": "17:00",
-   "place": "Národní divadlo",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Divadlo",
-   "source_categories": "Divadlo, Opera, Pro rodiny",
-   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/prodana-nevesta-3266368?t=2027-01-01-17-00",
-   "source": "nd",
-   "organizer": "Národní divadlo",
-   "organizer_url": "https://www.narodni-divadlo.cz/"
-  },
-  {
-   "id": "cf-ceska-filharmonie-silvestrovske-a-novorocni-koncerty-2027-01-01",
-   "name": "Česká filharmonie • Silvestrovské a novoroční koncerty",
-   "date_from": "2027-01-01",
-   "date_to": "2027-01-01",
-   "time": "20:00",
-   "place": "Rudolfinum",
-   "city": "Praha",
-   "region": "praha",
-   "category": "Koncerty",
-   "source_categories": "Koncerty, Česká filharmonie, Mimořádný koncert, Živě 1. ledna 2027",
-   "url": "https://www.ceskafilharmonie.cz/event/35551-ceska-filharmonie-silvestrovske-a-novorocni-koncerty/",
-   "source": "cf",
-   "organizer": "Česká filharmonie",
-   "organizer_url": "https://www.ceskafilharmonie.cz/"
   },
   {
    "id": "nd-kraska-a-zvire-3266427-2027-01-02",
@@ -1396,6 +1291,22 @@
    "source_categories": "Sport, Hokej, Maxa liga",
    "url": "https://www.hokej.cz/zapas/2931033",
    "source": "hokej"
+  },
+  {
+   "id": "pct-tri-kralove-v-zoo-2027-01-06",
+   "name": "Tři králové v zoo",
+   "date_from": "2027-01-06",
+   "date_to": "2027-01-06",
+   "time": "10:00",
+   "place": "Zoologická zahrada hl. m. Prahy",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Ostatní",
+   "source_categories": "Ostatní, Oslavy a tradice, Pro rodiny",
+   "url": "https://prague.eu/cs/akce/tri-kralove-v-zoo/",
+   "source": "pct",
+   "organizer": "Prague City Tourism",
+   "organizer_url": "https://prague.eu/"
   },
   {
    "id": "pct-trikralove-otuzilecke-plavani-2027-01-06",
@@ -2926,6 +2837,22 @@
    "source": "o2",
    "organizer": "O2 universum",
    "organizer_url": "https://www.o2universum.cz/"
+  },
+  {
+   "id": "nd-prodana-nevesta-3266368-2027-01-16",
+   "name": "Prodaná nevěsta (opera)",
+   "date_from": "2027-01-16",
+   "date_to": "2027-01-16",
+   "time": "18:00",
+   "place": "Národní divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Opera, Pro rodiny",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/prodana-nevesta-3266368?t=2027-01-16-18-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
    "id": "hokej-2931057",
@@ -8500,6 +8427,22 @@
    "source_categories": "Sport, Hokej, Tipsport extraliga",
    "url": "https://www.hokej.cz/zapas/2928608",
    "source": "hokej"
+  },
+  {
+   "id": "nd-antigona-i-abdssjt-ohzzzdaxasya-2027-03-03",
+   "name": "Antigona (činohra)",
+   "date_from": "2027-03-03",
+   "date_to": "2027-03-03",
+   "time": "19:00",
+   "place": "Stavovské divadlo",
+   "city": "Praha",
+   "region": "praha",
+   "category": "Divadlo",
+   "source_categories": "Divadlo, Činohra, Předpremiéra, Premiéra, Premiérový titul",
+   "url": "https://www.narodni-divadlo.cz/cs/predstaveni/antigona-I_ABDssjT-OHzzzDAxAsyA?t=2027-03-03-19-00",
+   "source": "nd",
+   "organizer": "Národní divadlo",
+   "organizer_url": "https://www.narodni-divadlo.cz/"
   },
   {
    "id": "brno-318033",
